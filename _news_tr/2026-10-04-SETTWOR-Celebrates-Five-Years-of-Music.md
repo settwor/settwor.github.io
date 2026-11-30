@@ -17,7 +17,7 @@ sources:
   url: "https://open.spotify.com/album/3UrdnEuxVtAhYsTRBQ3ueO"
   site: "Spotify"
 - title: "Todos os lançamentos do SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 - title: "Biografia do SETTWOR"
   url: "/bio/pt/"
@@ -37,7 +37,7 @@ sources:
 ---
 Em 4 de outubro de 2026, completaram-se cinco anos desde que o SETTWOR lançou [*Light Wave*](https://open.spotify.com/album/3UrdnEuxVtAhYsTRBQ3ueO), sua primeira faixa oficial. Daniil Shulha tinha 14 anos quando ela saiu, em 4 de outubro de 2021.[\[1\]](#ref-1)
 
-Seu interesse por música começou antes. [*Light Wave*](/releases.html#release-light-wave) foi a primeira vez que ele compartilhou oficialmente o seu trabalho.
+Seu interesse por música começou antes. [*Light Wave*](/releases#release-light-wave) foi a primeira vez que ele compartilhou oficialmente o seu trabalho.
 
 **De batidas simples a uma carreira musical**
 
@@ -49,9 +49,9 @@ Como ele conta em [sua biografia](/bio/pt/), ouvir que as pessoas estavam escuta
 
 **Encontrando o próprio som**
 
-Em 8 de maio de 2022, lançou [*LUNATIC*](/releases.html#release-lunatic), sua primeira faixa no gênero [phonk](https://en.wikipedia.org/wiki/Phonk). O phonk se tornou a principal direção de seus primeiros lançamentos.
+Em 8 de maio de 2022, lançou [*LUNATIC*](/releases#release-lunatic), sua primeira faixa no gênero [phonk](https://en.wikipedia.org/wiki/Phonk). O phonk se tornou a principal direção de seus primeiros lançamentos.
 
-Seu som começou a mudar com [*DON’T STOP*](/releases.html#release-don-t-stop), em dezembro de 2023. Em 2024, lançou seu primeiro álbum completo, [*GET IT, Vol.1*](/releases.html#release-get-it-vol-1). Ele incluía *GOT ME UP 2*, que depois se tornou sua faixa de maior sucesso. Em 28 de março de 2025, lançou o [*BREAKPOINT Mixtape*](/releases.html#release-breakpoint-mixtape). Depois dele, passou a explorar o Brazilian Phonk, o house e o [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).[\[2\]](#ref-2)[\[5\]](#ref-5)[\[6\]](#ref-6)[\[7\]](#ref-7)
+Seu som começou a mudar com [*DON’T STOP*](/releases#release-don-t-stop), em dezembro de 2023. Em 2024, lançou seu primeiro álbum completo, [*GET IT, Vol.1*](/releases#release-get-it-vol-1). Ele incluía *GOT ME UP 2*, que depois se tornou sua faixa de maior sucesso. Em 28 de março de 2025, lançou o [*BREAKPOINT Mixtape*](/releases#release-breakpoint-mixtape). Depois dele, passou a explorar o Brazilian Phonk, o house e o [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).[\[2\]](#ref-2)[\[5\]](#ref-5)[\[6\]](#ref-6)[\[7\]](#ref-7)
 
 **Cinco anos de crescimento**
 

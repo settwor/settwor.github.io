@@ -32,7 +32,7 @@ sources:
   url: "https://en.wikipedia.org/wiki/Rio_de_Janeiro_(state)"
   site: "Wikipedia"
 - title: "Все релизы SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 ---
 10 октября 2026 года SETTWOR выпустил [*Toma Jatada*](https://open.spotify.com/album/00W2qdOjV3whkK3L6W2VxL), совместную работу с бразильским артистом [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2). Релиз поддержал лейбл Authentic Records. Это очередной трек SETTWOR в бразильском фонке.[\[1\]](#ref-1)[\[3\]](#ref-3)
@@ -41,4 +41,4 @@ MC GW, настоящее имя которого Глаусио Уильям д
 
 Его карьера пошла вверх после *Sarra Novinha no Grau*. Затем вышли *Ritmo Mexicano* и *Atura ou Surta*. Теперь его вокал звучит и за пределами Бразилии, в ремиксах в бразильском фонке, фонк и электронной музыке. Один из примеров — *MONTAGEM - PR FUNK*, выпущенный в 2023 году вместе с S3BZS и MC Menor do Alvorada. Продюсеры в самых разных стилях используют его вокал.
 
-С *Toma Jatada* SETTWOR присоединяется к артистам, которые работали с MC GW. Экспериментировать с бразильским фонком он начал [в конце 2025 года](/releases.html#release-noite-selvagem). Все его треки перечислены на [странице релизов](/releases.html).[\[7\]](#ref-7)
+С *Toma Jatada* SETTWOR присоединяется к артистам, которые работали с MC GW. Экспериментировать с бразильским фонком он начал [в конце 2025 года](/releases#release-noite-selvagem). Все его треки перечислены на [странице релизов](/releases).[\[7\]](#ref-7)

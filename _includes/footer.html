@@ -5,7 +5,7 @@
 {%- endcomment -%}
 {%- assign ft_tl = i18n_lang -%}{%- assign ft_lp = i18n_lp -%}
 {%- if ft_lp == "" -%}
-{%- assign ft_releases = "/releases.html" -%}{%- assign ft_news = "/news/" -%}{%- assign ft_streams = "/streams.html" -%}{%- assign ft_photos = "/photo.html" -%}{%- assign ft_bio = "/bio.html" -%}{%- assign ft_biolink = " data-bio-link" -%}{%- assign ft_privacy = "/privacy.html" -%}{%- assign ft_license = "/license.html" -%}
+{%- assign ft_releases = "/releases" -%}{%- assign ft_news = "/news/" -%}{%- assign ft_streams = "/streams" -%}{%- assign ft_photos = "/photo" -%}{%- assign ft_bio = "/bio" -%}{%- assign ft_biolink = " data-bio-link" -%}{%- assign ft_privacy = "/privacy" -%}{%- assign ft_license = "/license" -%}
 {%- else -%}
 {%- include i18n-urls.html lang=ft_tl -%}
 {%- assign ft_releases = i18n_u_releases -%}{%- assign ft_news = i18n_u_news -%}{%- assign ft_streams = i18n_u_streams -%}{%- assign ft_photos = i18n_u_photo -%}{%- assign ft_bio = i18n_bio -%}{%- assign ft_biolink = "" -%}{%- assign ft_privacy = i18n_u_privacy -%}{%- assign ft_license = i18n_u_license -%}
@@ -55,7 +55,7 @@
             <ul class="footer-links">
                 {%- assign bio_list = site.bio | sort: "order" %}
                 {%- for item in bio_list %}
-                <li><a href="{{ item.url }}" hreflang="{{ item.lang }}" lang="{{ item.lang }}">{{ item.lang_name }}</a></li>
+                <li><a href="{{ item.url | replace: ".html", "" }}" hreflang="{{ item.lang }}" lang="{{ item.lang }}">{{ item.lang_name }}</a></li>
                 {%- endfor %}
             </ul>
         </nav>

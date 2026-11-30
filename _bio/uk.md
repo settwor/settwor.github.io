@@ -137,7 +137,7 @@ sources:
   url: "/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/"
   site: "settwor.com.pl — новина"
 - title: "Усі релізи SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 external_title: "Посилання"
 external:
@@ -160,10 +160,10 @@ external:
   url: "/"
   desc: "новини, релізи та фото"
 - name: "Усі релізи SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   desc: ""
 - name: "Фотографії SETTWOR"
-  url: "/photo.html"
+  url: "/photo"
   desc: "вільне використання із зазначенням автора"
 - name: "Creative Commons BY 4.0"
   url: "https://creativecommons.org/licenses/by/4.0/"
@@ -188,7 +188,7 @@ external:
 
 SETTWOR працює музичним продюсером і робить [фонк](https://en.wikipedia.org/wiki/Phonk), [бразильський фанк](https://en.wikipedia.org/wiki/Funk_carioca) та [танцювальну електронну музику](https://en.wikipedia.org/wiki/Electronic_dance_music). Родом він із [Кривого Рогу](https://en.wikipedia.org/wiki/Kryvyi_Rih), [Україна](https://en.wikipedia.org/wiki/Ukraine), а в 2022 році переїхав до [Польщі](https://en.wikipedia.org/wiki/Poland). Окрім музики, керує відомим 8D-каналом.[\[1\]](#ref-1)[\[14\]](#ref-14)[\[15\]](#ref-15)
 
-На платформі [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio) SETTWOR входить до числа виконавців фонку, яких активно слухають. Його треки стабільно набирають прослуховування й продовжують залучати нових слухачів.[\[2\]](#ref-2) SETTWOR — активний і стрімко зростаючий артист. У квітні 2025 року він посідав 6 місце серед виконавців фонку на Pandora, а в [рейтингу Ledgertone](/top-phonk-artist.html) від 27 жовтня 2026 року посідає 13 місце в Phonk і 22 місце в Brazilian Phonk.
+На платформі [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio) SETTWOR входить до числа виконавців фонку, яких активно слухають. Його треки стабільно набирають прослуховування й продовжують залучати нових слухачів.[\[2\]](#ref-2) SETTWOR — активний і стрімко зростаючий артист. У квітні 2025 року він посідав 6 місце серед виконавців фонку на Pandora, а в [рейтингу Ledgertone](/top-phonk-artist) від 27 жовтня 2026 року посідає 13 місце в Phonk і 22 місце в Brazilian Phonk.
 
 ### Особиста інформація
 
@@ -212,7 +212,7 @@ SETTWOR народився 8 лютого 2007 року в [Кривому Ро�
 
 У 2020 році він узяв псевдонім SETTWOR і створив однойменний канал на [YouTube](https://youtube.com/c/settwor), щоб публікувати свої роботи та майбутню музику.[\[3\]](#ref-3)
 
-Перший реліз, «[Light Wave](/releases.html#release-light-wave)», вийшов у 2021 році, після багатьох спроб і помилок.[\[19\]](#ref-19)[\[20\]](#ref-20) Перший трек у жанрі [фонк](https://en.wikipedia.org/wiki/Phonk), [Lunatic](/releases.html#release-lunatic), з’явився 8 травня 2022 року.[\[3\]](#ref-3)
+Перший реліз, «[Light Wave](/releases#release-light-wave)», вийшов у 2021 році, після багатьох спроб і помилок.[\[19\]](#ref-19)[\[20\]](#ref-20) Перший трек у жанрі [фонк](https://en.wikipedia.org/wiki/Phonk), [Lunatic](/releases#release-lunatic), з’явився 8 травня 2022 року.[\[3\]](#ref-3)
 
 Перших слухачів SETTWOR прийняв тепло: йому здавалося неможливим, що хтось справді слухає його музику. Кожне прослуховування давало надію, що його роботи можуть подобатися людям, і сильно мотивувало продовжувати. Він не раз казав, як цінує кожного слухача: для нього вони значать більше, ніж можна уявити.
 
@@ -220,9 +220,9 @@ SETTWOR народився 8 лютого 2007 року в [Кривому Ро�
 
 З 2021 по 2025 рік SETTWOR крок за кроком набирався досвіду й випускав дедалі більше робіт. Аудиторії в нього майже не було. Він вчився та шукав власне звучання, а основним жанром лишався фонк.
 
-9 лютого 2023 року вийшов трек [GOT ME UP](/releases.html#release-got-me-up). Пізніше, з альбомом [GET IT, Vol.1](/releases.html#release-get-it-vol-1), коли в SETTWOR було більше досвіду й технічних навичок, він випустив перероблену версію, [GOT ME UP 2](/releases.html#release-get-it-vol-1). Найбільше прослуховувань у його каталозі набрав саме GOT ME UP 2, він сильно виділяється серед решти робіт.[\[6\]](#ref-6)[\[20\]](#ref-20)
+9 лютого 2023 року вийшов трек [GOT ME UP](/releases#release-got-me-up). Пізніше, з альбомом [GET IT, Vol.1](/releases#release-get-it-vol-1), коли в SETTWOR було більше досвіду й технічних навичок, він випустив перероблену версію, [GOT ME UP 2](/releases#release-get-it-vol-1). Найбільше прослуховувань у його каталозі набрав саме GOT ME UP 2, він сильно виділяється серед решти робіт.[\[6\]](#ref-6)[\[20\]](#ref-20)
 
-15 грудня 2023 року вийшов [DON'T STOP](/releases.html#release-don-t-stop). Звучанням він помітно відрізнявся від попередніх фонк-релізів і відкривав новий напрям. Для творчості SETTWOR це був перший помітний поворот. Фонком він і далі займався, але стиль і підхід до продакшну змінилися, а основну увагу він почав приділяти альбомам, а не окремим синглам. Відтоді він експериментує з різними стилями, і це досі лишається важливою частиною його роботи.[\[20\]](#ref-20)
+15 грудня 2023 року вийшов [DON'T STOP](/releases#release-don-t-stop). Звучанням він помітно відрізнявся від попередніх фонк-релізів і відкривав новий напрям. Для творчості SETTWOR це був перший помітний поворот. Фонком він і далі займався, але стиль і підхід до продакшну змінилися, а основну увагу він почав приділяти альбомам, а не окремим синглам. Відтоді він експериментує з різними стилями, і це досі лишається важливою частиною його роботи.[\[20\]](#ref-20)
 
 ### Музика і життя
 
@@ -232,15 +232,15 @@ SETTWOR одночасно любив і ненавидів те, що музи�
 
 ### 2025 рік
 
-Перед виходом [BREAKPOINT Mixtape](/releases.html#release-breakpoint-mixtape) 28 березня 2025 року SETTWOR вирішив просувати свої треки активніше, ніж раніше. Він також натякнув, що може піти з фонку, частково або повністю, щоб спробувати інші напрями. Так і сталося: мікстейп позначив зміну стилю й рух до нового звучання. Зараз він працює над треками, які ближчі до [бразильського фанку](https://en.wikipedia.org/wiki/Funk_carioca), хаусу та [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).[\[5\]](#ref-5)
+Перед виходом [BREAKPOINT Mixtape](/releases#release-breakpoint-mixtape) 28 березня 2025 року SETTWOR вирішив просувати свої треки активніше, ніж раніше. Він також натякнув, що може піти з фонку, частково або повністю, щоб спробувати інші напрями. Так і сталося: мікстейп позначив зміну стилю й рух до нового звучання. Зараз він працює над треками, які ближчі до [бразильського фанку](https://en.wikipedia.org/wiki/Funk_carioca), хаусу та [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).[\[5\]](#ref-5)
 
-Невдовзі після виходу мікстейпу трек [GOT ME UP 2](/releases.html#release-get-it-vol-1) із попереднього альбому [GET IT, Vol.1](/releases.html#release-get-it-vol-1) набрав рекордну для SETTWOR кількість прослуховувань і продовжує зростати. Решта його пісень теж привертають увагу, набирають стріми й потрапляють до плейлистів.[\[6\]](#ref-6)
+Невдовзі після виходу мікстейпу трек [GOT ME UP 2](/releases#release-get-it-vol-1) із попереднього альбому [GET IT, Vol.1](/releases#release-get-it-vol-1) набрав рекордну для SETTWOR кількість прослуховувань і продовжує зростати. Решта його пісень теж привертають увагу, набирають стріми й потрапляють до плейлистів.[\[6\]](#ref-6)
 
-26 вересня 2025 року вийшов [OG KILLIN’](/releases.html#release-og-killin): агресивний, швидкий басовий трек. У ньому сира енергія та дух олдскульного «тру фонку» в його найкращі роки, того звучання, за яке шанувальники колись полюбили жанр. Трек задуманий як данина поваги легендарному, автентичному фонку.[\[20\]](#ref-20)
+26 вересня 2025 року вийшов [OG KILLIN’](/releases#release-og-killin): агресивний, швидкий басовий трек. У ньому сира енергія та дух олдскульного «тру фонку» в його найкращі роки, того звучання, за яке шанувальники колись полюбили жанр. Трек задуманий як данина поваги легендарному, автентичному фонку.[\[20\]](#ref-20)
 
 Для самого артиста це було несподіванкою, але в перші дні після виходу трек набрав рекордну кількість прослуховувань. Інтерес слухачів до класичного олдскульного фонку нікуди не зник.
 
-12 грудня 2025 року вийшов [NOITE SELVAGEM](/releases.html#release-noite-selvagem), перша робота SETTWOR у жанрі бразильського фанку. Реліз відкрив новий напрям у його музиці й показав, що він хоче експериментувати зі звучанням.[\[7\]](#ref-7)
+12 грудня 2025 року вийшов [NOITE SELVAGEM](/releases#release-noite-selvagem), перша робота SETTWOR у жанрі бразильського фанку. Реліз відкрив новий напрям у його музиці й показав, що він хоче експериментувати зі звучанням.[\[7\]](#ref-7)
 
 Наприкінці 2025 року SETTWOR зацікавився бразильським фанком і випустив два треки в цьому стилі. Початок 2026 року теж пройшов під фанк, і до весни це залишалося єдиним напрямом його нових робіт. За словами артиста, він перевіряв, як аудиторія відреагує на бразильський фанк. Повністю переходити на нього SETTWOR не збирається: для нього це експеримент, бо бразильський фанк не його основний напрям.[\[15\]](#ref-15)[\[20\]](#ref-20)
 
@@ -252,29 +252,29 @@ SETTWOR одночасно любив і ненавидів те, що музи�
 
 У березні зростання стало рівнішим. У квітні загальна кількість прослуховувань перевищила 200 000 за місяць, майже вдвічі більше, ніж місяцем раніше. Вище за один місяць у SETTWOR ще не було.
 
-4 вересня 2026 року вийшов перевипуск [SE TU QUER](/releases.html#release-se-tu-quer), тепер уже спільний із Mc Baiano. Його вокал SETTWOR використав ще в оригінальній версії треку. Реліз вийшов на Authentic Records. За п’ять років музичної кар’єри це перша спільна робота SETTWOR з іншим артистом.[\[8\]](#ref-8)[\[17\]](#ref-17)
+4 вересня 2026 року вийшов перевипуск [SE TU QUER](/releases#release-se-tu-quer), тепер уже спільний із Mc Baiano. Його вокал SETTWOR використав ще в оригінальній версії треку. Реліз вийшов на Authentic Records. За п’ять років музичної кар’єри це перша спільна робота SETTWOR з іншим артистом.[\[8\]](#ref-8)[\[17\]](#ref-17)
 
-10 жовтня 2026 року вийшов [Toma Jatada](/releases.html#release-toma-jatada), спільний трек SETTWOR і [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2), відомого артиста та головного голосу бразильського фанку. Реліз вийшов за підтримки Authentic Records.[\[9\]](#ref-9)[\[13\]](#ref-13)[\[18\]](#ref-18)
+10 жовтня 2026 року вийшов [Toma Jatada](/releases#release-toma-jatada), спільний трек SETTWOR і [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2), відомого артиста та головного голосу бразильського фанку. Реліз вийшов за підтримки Authentic Records.[\[9\]](#ref-9)[\[13\]](#ref-13)[\[18\]](#ref-18)
 
 ### Серія релізів
 
-З [OG KILLIN’](/releases.html#release-og-killin) SETTWOR запустив регулярну серію релізів: новий трек кожної другої п’ятниці, тобто два релізи на місяць. У серії вийшли OG KILLIN’, [Ball Hard](/releases.html#release-ball-hard), [anguish✟](/releases.html#release-anguish), [Disco 00](/releases.html#release-disco-00), [THE TROOPER](/releases.html#release-the-trooper), [PIT STOP](/releases.html#release-pit-stop), [NOITE SELVAGEM](/releases.html#release-noite-selvagem), [MENTE LOUCA](/releases.html#release-mente-louca), [SE TU QUER](/releases.html#release-se-tu-quer), [GUARDA CHUVA](/releases.html#release-guarda-chuva), [BATE NA PICA](/releases.html#release-bate-na-pica), [ENTÃO CHUPA](/releases.html#release-entao-chupa), [MEU BONECO](/releases.html#release-meu-boneco), [GOT ME UP (Deluxe)](/releases.html#release-got-me-up-deluxe), [BRUMA AURA](/releases.html#release-bruma-aura) та [XEREQUINHA NERVOSA](/releases.html#release-xerequinha-nervosa). Після «XEREQUINHA NERVOSA» SETTWOR перервав серію.[\[11\]](#ref-11)[\[12\]](#ref-12)[\[20\]](#ref-20)
+З [OG KILLIN’](/releases#release-og-killin) SETTWOR запустив регулярну серію релізів: новий трек кожної другої п’ятниці, тобто два релізи на місяць. У серії вийшли OG KILLIN’, [Ball Hard](/releases#release-ball-hard), [anguish✟](/releases#release-anguish), [Disco 00](/releases#release-disco-00), [THE TROOPER](/releases#release-the-trooper), [PIT STOP](/releases#release-pit-stop), [NOITE SELVAGEM](/releases#release-noite-selvagem), [MENTE LOUCA](/releases#release-mente-louca), [SE TU QUER](/releases#release-se-tu-quer), [GUARDA CHUVA](/releases#release-guarda-chuva), [BATE NA PICA](/releases#release-bate-na-pica), [ENTÃO CHUPA](/releases#release-entao-chupa), [MEU BONECO](/releases#release-meu-boneco), [GOT ME UP (Deluxe)](/releases#release-got-me-up-deluxe), [BRUMA AURA](/releases#release-bruma-aura) та [XEREQUINHA NERVOSA](/releases#release-xerequinha-nervosa). Після «XEREQUINHA NERVOSA» SETTWOR перервав серію.[\[11\]](#ref-11)[\[12\]](#ref-12)[\[20\]](#ref-20)
 
 ## Значущі роботи
 
-- [Light Wave](/releases.html#release-light-wave) (2021): дебютний трек SETTWOR, з нього почалася його музична діяльність.
-- [LUNATIC](/releases.html#release-lunatic) (2022): перша робота артиста в жанрі [фонк](https://en.wikipedia.org/wiki/Phonk).
-- [GET IT, Vol.1](/releases.html#release-get-it-vol-1) (альбом, 2024): перший повноформатний альбом SETTWOR.
-- [GOT ME UP 2](/releases.html#release-get-it-vol-1) (2024): перший реліз артиста, що набрав помітну кількість прослуховувань.
-- [BREAKPOINT Mixtape](/releases.html#release-breakpoint-mixtape) (2025): реліз, з якого почалася зміна основного музичного напряму та частковий відхід від жанру фонк.
-- [NOITE SELVAGEM](/releases.html#release-noite-selvagem) (2025): перша робота SETTWOR у жанрі [бразильського фанку](https://en.wikipedia.org/wiki/Funk_carioca).
-- [SE TU QUER](/releases.html#release-se-tu-quer) (2026): перша спільна робота SETTWOR з іншим артистом.
+- [Light Wave](/releases#release-light-wave) (2021): дебютний трек SETTWOR, з нього почалася його музична діяльність.
+- [LUNATIC](/releases#release-lunatic) (2022): перша робота артиста в жанрі [фонк](https://en.wikipedia.org/wiki/Phonk).
+- [GET IT, Vol.1](/releases#release-get-it-vol-1) (альбом, 2024): перший повноформатний альбом SETTWOR.
+- [GOT ME UP 2](/releases#release-get-it-vol-1) (2024): перший реліз артиста, що набрав помітну кількість прослуховувань.
+- [BREAKPOINT Mixtape](/releases#release-breakpoint-mixtape) (2025): реліз, з якого почалася зміна основного музичного напряму та частковий відхід від жанру фонк.
+- [NOITE SELVAGEM](/releases#release-noite-selvagem) (2025): перша робота SETTWOR у жанрі [бразильського фанку](https://en.wikipedia.org/wiki/Funk_carioca).
+- [SE TU QUER](/releases#release-se-tu-quer) (2026): перша спільна робота SETTWOR з іншим артистом.
 
 ## Історія треків
 
 ### GOT ME UP 2
 
-3 квітня 2025 року [GOT ME UP 2](/releases.html#release-get-it-vol-1) з альбому [GET IT, Vol.1](/releases.html#release-get-it-vol-1) набрав 100 000 прослуховувань на платформі [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio). Для SETTWOR це було одне з помітних досягнень на той момент.[\[6\]](#ref-6)
+3 квітня 2025 року [GOT ME UP 2](/releases#release-get-it-vol-1) з альбому [GET IT, Vol.1](/releases#release-get-it-vol-1) набрав 100 000 прослуховувань на платформі [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio). Для SETTWOR це було одне з помітних досягнень на той момент.[\[6\]](#ref-6)
 
 Через кілька місяців, 22 липня 2025 року, трек пройшов рубіж у 500 000 прослуховувань і став одним із ключових релізів у кар’єрі артиста.
 
@@ -286,9 +286,9 @@ SETTWOR одночасно любив і ненавидів те, що музи�
 
 ### GOT ME UP (Deluxe)
 
-На честь другої річниці альбому [GET IT, Vol.1](/releases.html#release-get-it-vol-1) та успіху його найпопулярнішого на той момент треку [GOT ME UP 2](/releases.html#release-get-it-vol-1) SETTWOR випустив 15 березня 2026 року альбом [GOT ME UP (Deluxe)](/releases.html#release-got-me-up-deluxe).[\[10\]](#ref-10)
+На честь другої річниці альбому [GET IT, Vol.1](/releases#release-get-it-vol-1) та успіху його найпопулярнішого на той момент треку [GOT ME UP 2](/releases#release-get-it-vol-1) SETTWOR випустив 15 березня 2026 року альбом [GOT ME UP (Deluxe)](/releases#release-got-me-up-deluxe).[\[10\]](#ref-10)
 
-До альбому увійшли оригінальна версія першого треку [GOT ME UP](/releases.html#release-got-me-up), оновлена версія з покращеною якістю [GOT ME UP (Alternate Mix)](/releases.html#release-got-me-up-deluxe), трек GOT ME UP 2 та його ремастерована версія [GOT ME UP 2 (Alternate Mix)](/releases.html#release-got-me-up-deluxe). Крім того, у кожного треку є дві додаткові версії: уповільнена (Slowed) і прискорена (Sped Up).[\[10\]](#ref-10)
+До альбому увійшли оригінальна версія першого треку [GOT ME UP](/releases#release-got-me-up), оновлена версія з покращеною якістю [GOT ME UP (Alternate Mix)](/releases#release-got-me-up-deluxe), трек GOT ME UP 2 та його ремастерована версія [GOT ME UP 2 (Alternate Mix)](/releases#release-got-me-up-deluxe). Крім того, у кожного треку є дві додаткові версії: уповільнена (Slowed) і прискорена (Sped Up).[\[10\]](#ref-10)
 
 Загалом в альбом увійшло 12 композицій.
 
@@ -298,7 +298,7 @@ SETTWOR одночасно любив і ненавидів те, що музи�
 
 ### Інші треки
 
-Трек [PIT STOP](/releases.html#release-pit-stop) став релізом, що найшвидше набирав прослуховування в історії SETTWOR за перший тиждень після виходу. Пізніше [SE TU QUER](/releases.html#release-se-tu-quer) встановив новий рекорд, досягнувши 1 000 прослуховувань на [Spotify](https://open.spotify.com/artist/5BD8hsAGp1fwJKcnlQWjGf) за 6 днів і 10 000 за 36 днів. Цей результат побив [XEREQUINHA NERVOSA](/releases.html#release-xerequinha-nervosa): 10 000 прослуховувань усього за 11 днів.[\[8\]](#ref-8)[\[11\]](#ref-11)[\[12\]](#ref-12)
+Трек [PIT STOP](/releases#release-pit-stop) став релізом, що найшвидше набирав прослуховування в історії SETTWOR за перший тиждень після виходу. Пізніше [SE TU QUER](/releases#release-se-tu-quer) встановив новий рекорд, досягнувши 1 000 прослуховувань на [Spotify](https://open.spotify.com/artist/5BD8hsAGp1fwJKcnlQWjGf) за 6 днів і 10 000 за 36 днів. Цей результат побив [XEREQUINHA NERVOSA](/releases#release-xerequinha-nervosa): 10 000 прослуховувань усього за 11 днів.[\[8\]](#ref-8)[\[11\]](#ref-11)[\[12\]](#ref-12)
 
 ### Історія прослуховувань
 

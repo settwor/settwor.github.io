@@ -58,7 +58,7 @@ layout: default
         <section class="article" aria-labelledby="article-title">
             <h1 class="article__title" id="article-title">{{ page.title }}</h1>
             <p class="article__deck">This article is published on a separate page.</p>
-            <p class="center"><a class="btn" href="{{ page.legacy_url }}">Read the article</a></p>
+            <p class="center"><a class="btn" href="{{ page.legacy_url | replace: ".html", "" }}">Read the article</a></p>
         </section>
 {%- else %}
         <article class="article">
@@ -104,7 +104,7 @@ layout: default
             <aside class="article__more" aria-labelledby="more-title">
                 <h2 class="article__more-title" id="more-title">{{ art_more }}</h2>
                 <ul>
-                    <li><a href="{% if i18n_lang == "en" %}{{ first_bio.url }}{% else %}{{ i18n_bio }}{% endif %}">{{ art_t_bio }}</a></li>
+                    <li><a href="{% if i18n_lang == "en" %}{{ first_bio.url | replace: ".html", "" }}{% else %}{{ i18n_bio }}{% endif %}">{{ art_t_bio }}</a></li>
                     <li><a href="{{ i18n_u_releases }}">{{ art_t_rel }}</a></li>
                     <li><a href="{{ i18n_u_photo }}">{{ art_t_photo }}</a></li>
                     <li><a href="{{ i18n_u_news }}">{{ art_t_all }}</a></li>
@@ -116,13 +116,13 @@ layout: default
             {%- if newer or older %}
             <nav class="pager" aria-label="{{ art_t_amore }}">
                 {%- if newer %}
-                <a class="pager__link pager__link--newer" href="{{ newer.legacy_url | default: newer.url }}">
+                <a class="pager__link pager__link--newer" href="{{ newer.legacy_url | default: newer.url | replace: ".html", "" }}">
                     <span class="pager__label">{{ art_t_newer }}</span>
                     <span class="pager__title">{{ newer.title }}</span>
                 </a>
                 {%- endif %}
                 {%- if older %}
-                <a class="pager__link pager__link--older" href="{{ older.legacy_url | default: older.url }}">
+                <a class="pager__link pager__link--older" href="{{ older.legacy_url | default: older.url | replace: ".html", "" }}">
                     <span class="pager__label">{{ art_t_older }}</span>
                     <span class="pager__title">{{ older.title }}</span>
                 </a>
@@ -149,7 +149,7 @@ layout: default
                     {%- for item in art_pool limit: 5 %}
                     {%- if item.url != page.url and item.i18n_ready != false %}
                     <li>
-                        <a class="rail-link" href="{{ item.legacy_url | default: item.url }}">
+                        <a class="rail-link" href="{{ item.legacy_url | default: item.url | replace: ".html", "" }}">
                             <span class="rail-link__name">{{ item.title }}</span>
                             <span class="rail-link__desc">{% include i18n-date.html d=item.date %}</span>
                         </a>

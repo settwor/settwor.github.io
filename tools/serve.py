@@ -10,6 +10,9 @@ subprocess.run([sys.executable, os.path.join(root, "tools", "preview.py"), root,
 os.chdir(out)
 port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
 class H(http.server.SimpleHTTPRequestHandler):
+    def translate_path(self, path):  # the live host serves /name from name.html
+        p = super().translate_path(path)
+        return p + ".html" if not os.path.exists(p) and os.path.isfile(p + ".html") else p
     def send_error(self, code, *a, **k):
         if code == 404 and os.path.exists("404.html"):
             self.send_response(404); self.send_header("Content-Type", "text/html; charset=utf-8"); self.end_headers()

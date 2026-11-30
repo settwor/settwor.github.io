@@ -28,7 +28,7 @@ sources:
   url: "https://en.wikipedia.org/wiki/Rio_de_Janeiro_(state)"
   site: "Wikipedia"
 - title: "All SETTWOR releases"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 ---
 On October 10, 2026, SETTWOR released [*Toma Jatada*](https://open.spotify.com/album/00W2qdOjV3whkK3L6W2VxL), a collaboration with Brazilian artist [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2). Authentic Records supported the release. It is SETTWOR’s next track in Brazilian Phonk.[\[1\]](#ref-1)[\[3\]](#ref-3)
@@ -37,4 +37,4 @@ MC GW, whose real name is Gláucio William da Silva Jerônimo, is a singer and s
 
 His career picked up with *Sarra Novinha no Grau*. *Ritmo Mexicano* and *Atura ou Surta* came after it. His vocals now appear outside Brazil too, in Brazilian Phonk, phonk and electronic remixes. One example is *MONTAGEM - PR FUNK*, released in 2023 with S3BZS and MC Menor do Alvorada. Producers in many different styles use his vocals.
 
-With *Toma Jatada*, SETTWOR joins the artists who have worked with MC GW. He began experimenting with Brazilian Phonk in [late 2025](/releases.html#release-noite-selvagem). All of his tracks are listed on the [releases page](/releases.html).[\[7\]](#ref-7)
+With *Toma Jatada*, SETTWOR joins the artists who have worked with MC GW. He began experimenting with Brazilian Phonk in [late 2025](/releases#release-noite-selvagem). All of his tracks are listed on the [releases page](/releases).[\[7\]](#ref-7)

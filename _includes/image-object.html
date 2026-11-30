@@ -10,7 +10,7 @@
             "description": {{ include.alt | jsonify }},
             "datePublished": {{ include.date | date: "%Y-%m-%d" | jsonify }},
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "acquireLicensePage": "{{ site.url }}/license.html",
+            "acquireLicensePage": "{{ site.url }}/license",
             "copyrightNotice": {{ include.date | date: "© %Y SETTWOR" | jsonify }},
             "creditText": {{ include.credit | default: "Photo by SETTWOR" | jsonify }},
             "creator": { "@id": "{{ site.url }}/#artist" }

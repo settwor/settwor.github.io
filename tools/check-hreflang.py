@@ -57,7 +57,7 @@ def main():
                 continue
             path = os.path.join(d, f)
             rel = os.path.relpath(path, root).replace(os.sep, "/")
-            url = site + "/" + rel
+            url = site + "/" + rel[:-len(".html")]  # the live host serves /name from name.html
             if rel.endswith("index.html"):
                 url = site + "/" + rel[: -len("index.html")]
             h = Head()

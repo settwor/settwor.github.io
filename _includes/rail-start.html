@@ -3,7 +3,7 @@
   Each page chooses its own navigation with "rail:" in its front matter.
 {%- endcomment -%}
 {%- assign first_bio = site.bio | sort: "order" | first -%}
-{%- include nav-current.html -%}
+{%- include nav-current.html -%}{%- assign rs_page_url = page.url | replace: ".html", "" -%}
 {%- assign nav_val = "page" -%}{%- unless nav_exact -%}{%- assign nav_val = "true" -%}{%- endunless -%}
 {%- include i18n-gate.html -%}
 {%- comment -%} v11.51: the news lists of this column follow the page language: English = site.posts, another language = ready articles of site.news_tr (rs_np). The "#news" link of the home page only exists on the English home (home-body.html lists news for English only). {%- endcomment -%}
@@ -33,7 +33,7 @@
 {%- capture rs_t_top -%}{% include i18n-t.html key="menu_top_phonk" en="Top phonk artist" lang=i18n_gtl %}{%- endcapture -%}
 {%- comment -%} 11.35 addresses by language (the gate gives the English ones for biography pages). {%- endcomment -%}
 {%- if i18n_glp == "" -%}
-{%- assign rs_releases = "/releases.html" -%}{%- assign rs_news = "/news/" -%}{%- assign rs_streams = "/streams.html" -%}{%- assign rs_photos = "/photo.html" -%}{%- assign rs_top = "/top-phonk-artist.html" -%}{%- assign rs_biolink = " data-bio-link" -%}{%- assign rs_bio = first_bio.url -%}
+{%- assign rs_releases = "/releases" -%}{%- assign rs_news = "/news/" -%}{%- assign rs_streams = "/streams" -%}{%- assign rs_photos = "/photo" -%}{%- assign rs_top = "/top-phonk-artist" -%}{%- assign rs_biolink = " data-bio-link" -%}{%- assign rs_bio = first_bio.url | replace: ".html", "" -%}
 {%- else -%}
 {%- include i18n-urls.html lang=i18n_gtl -%}
 {%- assign rs_releases = i18n_u_releases -%}{%- assign rs_news = i18n_u_news -%}{%- assign rs_streams = i18n_u_streams -%}{%- assign rs_photos = i18n_u_photo -%}{%- assign rs_top = i18n_u_top -%}{%- assign rs_biolink = "" -%}{%- assign rs_bio = i18n_bio -%}
@@ -148,7 +148,7 @@
     <ul class="rail-list">
         {%- assign bio_list = site.bio | sort: "order" %}
         {%- for item in bio_list %}
-        <li><a class="rail-link" href="{{ item.url }}" hreflang="{{ item.lang }}" lang="{{ item.lang }}"{% if item.url == page.url %} aria-current="true"{% endif %}><span class="rail-link__name">{{ item.lang_name }}</span></a></li>
+        <li><a class="rail-link" href="{{ item.url | replace: ".html", "" }}" hreflang="{{ item.lang }}" lang="{{ item.lang }}"{% if item.url == page.url %} aria-current="true"{% endif %}><span class="rail-link__name">{{ item.lang_name }}</span></a></li>
         {%- endfor %}
     </ul>
 </nav>
@@ -161,7 +161,7 @@
         <li><a class="rail-link" href="{{ rs_streams }}"{% if nav_cur == "streams" %} aria-current="{{ nav_val }}"{% endif %}><span class="rail-link__name">{{ rs_t_m_str }}</span></a></li>
         <li><a class="rail-link" href="{{ rs_bio }}"{{ rs_biolink }}{% if nav_cur == "bio" %} aria-current="{{ nav_val }}"{% endif %}><span class="rail-link__name">{{ rs_t_m_bio }}</span></a></li>
         <li><a class="rail-link" href="{{ rs_photos }}"{% if nav_cur == "photos" %} aria-current="{{ nav_val }}"{% endif %}><span class="rail-link__name">{{ rs_t_photos }}</span></a></li>
-        <li><a class="rail-link" href="{{ rs_top }}"{% if page.url == rs_top %} aria-current="page"{% endif %}><span class="rail-link__name">{{ rs_t_top }}</span></a></li>
+        <li><a class="rail-link" href="{{ rs_top }}"{% if rs_page_url == rs_top %} aria-current="page"{% endif %}><span class="rail-link__name">{{ rs_t_top }}</span></a></li>
     </ul>
 </nav>
 {%- endif %}

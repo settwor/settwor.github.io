@@ -17,7 +17,7 @@ sources:
   url: "https://open.spotify.com/album/5csiNJwLmytqkoFfQcWINZ"
   site: "Spotify"
 - title: "Todos os lançamentos do SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 - title: "Funk carioca"
   url: "https://en.wikipedia.org/wiki/Funk_carioca"
@@ -32,4 +32,4 @@ A produção continua sendo dele: graves pesados, arranjo minimalista e um ritmo
 
 Mais faixas nesse estilo já estão em andamento. Várias devem sair em breve. Você pode ler mais sobre a trajetória dele na [biografia oficial](/bio/pt/).[\[4\]](#ref-4)
 
-NOITE SELVAGEM está disponível em [todas as principais plataformas de streaming](/releases.html#release-noite-selvagem).[\[2\]](#ref-2)
+NOITE SELVAGEM está disponível em [todas as principais plataformas de streaming](/releases#release-noite-selvagem).[\[2\]](#ref-2)

@@ -16,14 +16,14 @@
 {%- assign i18n_sg_names = "en:English,ru:Русский,pl:Polski,es:Español,pt:Português,uk:Українська" | split: "," -%}
     <script>
     (function () {
-        var BIO = { {% for item in site.bio %}{{ item.lang | jsonify }}: {{ item.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} };
+        var BIO = { {% for item in site.bio %}{{ item.lang | jsonify }}: {{ item.url | replace: ".html", "" | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} };
         var ALT = { {%- if i18n_sg_ref and i18n_sg_ref != "" and page.i18n_ready != false -%}
 {%- if i18n_sg_ref == "bio" -%}{%- assign i18n_sg_list = site.bio -%}{%- else -%}{%- assign i18n_sg_list = site.pages | where: "ref", i18n_sg_ref -%}{%- endif -%}
 {%- assign i18n_sg_first = true -%}
 {%- for i18n_sg_it in i18n_sg_list -%}{%- unless i18n_sg_it.i18n_ready == false -%}{%- assign i18n_sg_code = i18n_sg_it.lang | default: "en" -%}{%- assign i18n_sg_name = i18n_sg_it.lang_name -%}
 {%- unless i18n_sg_name and i18n_sg_name != "" -%}{%- for i18n_sg_pair in i18n_sg_names -%}{%- assign i18n_sg_kv = i18n_sg_pair | split: ":" -%}{%- if i18n_sg_kv[0] == i18n_sg_code -%}{%- assign i18n_sg_name = i18n_sg_kv[1] -%}{%- endif -%}{%- endfor -%}{%- endunless -%}
 {%- unless i18n_sg_first %}, {% endunless -%}{%- assign i18n_sg_first = false -%}
-{{ i18n_sg_code | jsonify }}: [{{ i18n_sg_it.url | jsonify }}, {{ i18n_sg_name | default: i18n_sg_code | jsonify }}]
+{{ i18n_sg_code | jsonify }}: [{{ i18n_sg_it.url | replace: ".html", "" | jsonify }}, {{ i18n_sg_name | default: i18n_sg_code | jsonify }}]
 {%- endunless -%}{%- endfor -%}
 {%- endif %} };
         var HERE = {{ page.lang | default: "en" | jsonify }};

@@ -27,4 +27,4 @@ sources:
 
 Authentic Records зв’язалися з SETTWOR, бо в оригінальній версії вокал Mc Baiano було використано без зазначення його як запрошеного артиста. Сторони обговорили це й домовилися про нову версію із зазначенням Mc Baiano.
 
-Це перша спільна робота SETTWOR з іншим артистом за [п’ять років випуску музики](/uk/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/).[\[2\]](#ref-2)[\[3\]](#ref-3) Трек є серед [усіх релізів SETTWOR](/releases.html#release-se-tu-quer).
+Це перша спільна робота SETTWOR з іншим артистом за [п’ять років випуску музики](/uk/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/).[\[2\]](#ref-2)[\[3\]](#ref-3) Трек є серед [усіх релізів SETTWOR](/releases#release-se-tu-quer).

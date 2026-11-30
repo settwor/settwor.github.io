@@ -12,7 +12,7 @@
 {%- comment -%} 11.39 (Phase 4): the old gate for biography pages is removed; a biography page has the header of its own language. {%- endcomment -%}
 {%- assign hd_tl = i18n_lang -%}{%- assign hd_lp = i18n_lp -%}
 {%- if hd_lp == "" -%}
-{%- assign hd_home = "/" -%}{%- assign hd_releases = "/releases.html" -%}{%- assign hd_news = "/news/" -%}{%- assign hd_streams = "/streams.html" -%}{%- assign hd_photos = "/photo.html" -%}{%- assign hd_bio = "/bio.html" -%}{%- assign hd_biolink = " data-bio-link" -%}
+{%- assign hd_home = "/" -%}{%- assign hd_releases = "/releases" -%}{%- assign hd_news = "/news/" -%}{%- assign hd_streams = "/streams" -%}{%- assign hd_photos = "/photo" -%}{%- assign hd_bio = "/bio" -%}{%- assign hd_biolink = " data-bio-link" -%}
 {%- else -%}
 {%- include i18n-urls.html lang=hd_tl -%}
 {%- assign hd_home = i18n_u_home -%}{%- if page.ref == "home" -%}{%- assign hd_home = page.url -%}{%- endif -%}{%- assign hd_releases = i18n_u_releases -%}{%- assign hd_news = i18n_u_news -%}{%- assign hd_streams = i18n_u_streams -%}{%- assign hd_photos = i18n_u_photo -%}{%- assign hd_bio = i18n_bio -%}{%- assign hd_biolink = "" -%}

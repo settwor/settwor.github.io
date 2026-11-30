@@ -17,19 +17,19 @@ sources:
   url: "https://open.spotify.com/album/5csiNJwLmytqkoFfQcWINZ"
   site: "Spotify"
 - title: "Все релизы SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 - title: "Funk carioca"
   url: "https://en.wikipedia.org/wiki/Funk_carioca"
   site: "Wikipedia"
 - title: "Биография SETTWOR"
-  url: "/bioRU.html"
+  url: "/bioRU"
   site: "settwor.com.pl"
 ---
 12 декабря 2025 года SETTWOR выпустил [NOITE SELVAGEM](https://open.spotify.com/album/5csiNJwLmytqkoFfQcWINZ), свой первый трек в жанре бразильский фонк.[\[1\]](#ref-1)[\[3\]](#ref-3)
 
 Продакшн по-прежнему его собственный: тяжёлый бас, минималистичная аранжировка и сильный ритм. SETTWOR говорит, что бразильский фонк пока эксперимент и полностью переходить в этот жанр он не планирует. Он хочет посмотреть, как слушатели отреагируют на такое звучание.
 
-Другие треки в этом стиле уже в работе. Несколько должны выйти в ближайшем будущем. Подробнее о его пути можно прочитать в [официальной биографии](/bioRU.html).[\[4\]](#ref-4)
+Другие треки в этом стиле уже в работе. Несколько должны выйти в ближайшем будущем. Подробнее о его пути можно прочитать в [официальной биографии](/bioRU).[\[4\]](#ref-4)
 
-NOITE SELVAGEM доступен на [всех основных стриминговых платформах](/releases.html#release-noite-selvagem).[\[2\]](#ref-2)
+NOITE SELVAGEM доступен на [всех основных стриминговых платформах](/releases#release-noite-selvagem).[\[2\]](#ref-2)

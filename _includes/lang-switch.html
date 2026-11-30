@@ -23,7 +23,7 @@
 {%- if i18n_ls_url == "" -%}{%- for i18n_ls_it in i18n_ls_homes -%}{%- assign i18n_ls_l = i18n_ls_it.lang | default: "en" -%}{%- if i18n_ls_l == i18n_ls_code and i18n_ls_it.i18n_ready != false -%}{%- assign i18n_ls_url = i18n_ls_it.url -%}{%- endif -%}{%- endfor -%}{%- endif -%}
 {%- if i18n_ls_url != "" -%}
 {%- assign i18n_ls_n = i18n_ls_n | plus: 1 -%}
-<li><a class="lang-dd__item" href="{{ i18n_ls_url }}" hreflang="{{ i18n_ls_code }}" lang="{{ i18n_ls_code }}"{% if i18n_ls_code == i18n_ls_cur %} aria-current="true"{% endif %}><span class="lang-dd__code">{{ i18n_ls_code | upcase }}</span><span>{{ i18n_ls_kv[1] }}</span></a></li>
+<li><a class="lang-dd__item" href="{{ i18n_ls_url | replace: ".html", "" }}" hreflang="{{ i18n_ls_code }}" lang="{{ i18n_ls_code }}"{% if i18n_ls_code == i18n_ls_cur %} aria-current="true"{% endif %}><span class="lang-dd__code">{{ i18n_ls_code | upcase }}</span><span>{{ i18n_ls_kv[1] }}</span></a></li>
 {%- endif -%}
 {%- endfor -%}
 {%- endcapture -%}

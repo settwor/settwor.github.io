@@ -17,19 +17,19 @@ sources:
   url: "https://open.spotify.com/album/5csiNJwLmytqkoFfQcWINZ"
   site: "Spotify"
 - title: "Wszystkie wydania SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 - title: "Funk carioca"
   url: "https://en.wikipedia.org/wiki/Funk_carioca"
   site: "Wikipedia"
 - title: "Biografia SETTWOR"
-  url: "/bioPL.html"
+  url: "/bioPL"
   site: "settwor.com.pl"
 ---
 12 grudnia 2025 roku SETTWOR wydał [NOITE SELVAGEM](https://open.spotify.com/album/5csiNJwLmytqkoFfQcWINZ), swój pierwszy utwór w gatunku Brazilian Phonk.[\[1\]](#ref-1)[\[3\]](#ref-3)
 
 Produkcja nadal jest jego własna: ciężki bas, minimalistyczny aranż i mocny rytm. SETTWOR mówi, że Brazilian Phonk to na razie eksperyment i nie planuje całkowicie przechodzić do tego gatunku. Chce zobaczyć, jak słuchacze zareagują na to brzmienie.
 
-Kolejne utwory w tym stylu są już w trakcie pracy. Kilka powinno ukazać się w niedalekiej przyszłości. Więcej o jego drodze możesz przeczytać w [oficjalnej biografii](/bioPL.html).[\[4\]](#ref-4)
+Kolejne utwory w tym stylu są już w trakcie pracy. Kilka powinno ukazać się w niedalekiej przyszłości. Więcej o jego drodze możesz przeczytać w [oficjalnej biografii](/bioPL).[\[4\]](#ref-4)
 
-NOITE SELVAGEM jest dostępny na [wszystkich głównych platformach streamingowych](/releases.html#release-noite-selvagem).[\[2\]](#ref-2)
+NOITE SELVAGEM jest dostępny na [wszystkich głównych platformach streamingowych](/releases#release-noite-selvagem).[\[2\]](#ref-2)

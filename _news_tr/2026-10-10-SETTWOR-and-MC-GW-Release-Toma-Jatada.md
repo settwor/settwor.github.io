@@ -32,7 +32,7 @@ sources:
   url: "https://en.wikipedia.org/wiki/Rio_de_Janeiro_(state)"
   site: "Wikipedia"
 - title: "Todos os lançamentos do SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 ---
 Em 10 de outubro de 2026, o SETTWOR lançou [*Toma Jatada*](https://open.spotify.com/album/00W2qdOjV3whkK3L6W2VxL), uma colaboração com o artista brasileiro [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2). A Authentic Records apoiou o lançamento. É a próxima faixa do SETTWOR no Brazilian Phonk.[\[1\]](#ref-1)[\[3\]](#ref-3)
@@ -41,4 +41,4 @@ MC GW, cujo nome verdadeiro é Gláucio William da Silva Jerônimo, é cantor e 
 
 Sua carreira ganhou impulso com *Sarra Novinha no Grau*. Depois vieram *Ritmo Mexicano* e *Atura ou Surta*. Hoje sua voz aparece também fora do Brasil, em remixes de Brazilian Phonk, phonk e música eletrônica. Um exemplo é *MONTAGEM - PR FUNK*, lançada em 2023 com S3BZS e MC Menor do Alvorada. Produtores de estilos muito diferentes usam seus vocais.
 
-Com *Toma Jatada*, o SETTWOR entra para o grupo de artistas que já trabalharam com MC GW. Ele começou a experimentar o Brazilian Phonk no [fim de 2025](/releases.html#release-noite-selvagem). Todas as suas faixas estão listadas na [página de lançamentos](/releases.html).[\[7\]](#ref-7)
+Com *Toma Jatada*, o SETTWOR entra para o grupo de artistas que já trabalharam com MC GW. Ele começou a experimentar o Brazilian Phonk no [fim de 2025](/releases#release-noite-selvagem). Todas as suas faixas estão listadas na [página de lançamentos](/releases).[\[7\]](#ref-7)

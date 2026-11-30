@@ -14,7 +14,7 @@
 {%- assign tp_t = site.data.i18n_pages[i18n_lang].top_phonk -%}
 {%- if i18n_lang == "en" -%}{%- assign tp_snap = tp_src.lt_snapshot -%}{%- else -%}{%- capture tp_snap %}{% include i18n-date.html d=tp_src.lt_snapshot_iso lang=i18n_lang %}{% endcapture -%}{%- endif -%}
 {%- assign tp_hl_s = "" -%}{%- assign tp_hl_r = "" -%}
-{%- if i18n_lang != "en" -%}{%- if i18n_u_streams == "/streams.html" -%}{%- assign tp_hl_s = ' hreflang="en"' -%}{%- endif -%}{%- if i18n_u_releases == "/releases.html" -%}{%- assign tp_hl_r = ' hreflang="en"' -%}{%- endif -%}{%- endif -%}
+{%- if i18n_lang != "en" -%}{%- if i18n_u_streams == "/streams" -%}{%- assign tp_hl_s = ' hreflang="en"' -%}{%- endif -%}{%- if i18n_u_releases == "/releases" -%}{%- assign tp_hl_r = ' hreflang="en"' -%}{%- endif -%}{%- endif -%}
 {%- assign tp_url = page.url | replace: ".html", "" | absolute_url -%}
 {%- assign tp_home = i18n_u_home | absolute_url -%}
 {%- assign tp_x = tp_t.title | default: "SETTWOR: a top phonk artist on Pandora" -%}
@@ -54,7 +54,7 @@
                 <li><a href="https://www.pandora.com/artist/settwor/ARZ4r4pddcgPq3c" rel="noopener">{{ tp_t.more_pandora | default: "SETTWOR on Pandora" }}</a></li>
                 <li><a href="https://open.spotify.com/artist/5BD8hsAGp1fwJKcnlQWjGf" rel="noopener">{{ tp_t.more_spotify | default: "SETTWOR on Spotify" }}</a></li>
                 <li><a href="https://ledgertone.settwor.com.pl/settwor.html" rel="noopener">{{ tp_t.more_lt | default: "SETTWOR on Pandora: 28-day listeners (Ledgertone)" }}</a>{% if i18n_lang == "en" %}, <a href="https://ledgertone.settwor.com.pl/settwor-ru.html" rel="noopener" hreflang="ru" lang="ru">по-русски</a>{% endif %}</li>
-                <li><a href="https://ledgertone.settwor.com.pl/index.html" rel="noopener">{{ tp_t.more_full | default: "Full Ledgertone ranking" }}</a></li>
+                <li><a href="https://ledgertone.settwor.com.pl/" rel="noopener">{{ tp_t.more_full | default: "Full Ledgertone ranking" }}</a></li>
                 <li><a href="{{ i18n_u_streams }}"{{ tp_hl_s }}>{{ tp_t.more_streams | default: "Plays and views on every platform" }}</a>{{ tp_t.more_and | default: " and " }}<a href="{{ i18n_u_releases }}"{{ tp_hl_r }}>{{ tp_t.more_releases | default: "all releases" }}</a></li>
             </ul>
 

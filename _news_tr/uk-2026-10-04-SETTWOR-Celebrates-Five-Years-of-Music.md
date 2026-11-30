@@ -17,7 +17,7 @@ sources:
   url: "https://open.spotify.com/album/3UrdnEuxVtAhYsTRBQ3ueO"
   site: "Spotify"
 - title: "Усі релізи SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 - title: "Біографія SETTWOR"
   url: "/bio/uk/"
@@ -37,7 +37,7 @@ sources:
 ---
 4 жовтня 2026 року виповнилося п’ять років відтоді, як SETTWOR випустив [*Light Wave*](https://open.spotify.com/album/3UrdnEuxVtAhYsTRBQ3ueO), свій перший офіційний трек. Daniil Shulha було 14 років, коли він вийшов 4 жовтня 2021 року.[\[1\]](#ref-1)
 
-Інтерес до музики з’явився в нього раніше. [*Light Wave*](/releases.html#release-light-wave) став першим разом, коли він офіційно поділився своєю роботою.
+Інтерес до музики з’явився в нього раніше. [*Light Wave*](/releases#release-light-wave) став першим разом, коли він офіційно поділився своєю роботою.
 
 **Від простих бітів до музичної кар’єри**
 
@@ -49,9 +49,9 @@ SETTWOR почав вчитися музичного продакшну з ну�
 
 **У пошуках власного звучання**
 
-8 травня 2022 року він випустив [*LUNATIC*](/releases.html#release-lunatic), свій перший трек у жанрі [phonk](https://en.wikipedia.org/wiki/Phonk). Phonk став основним напрямом його ранніх релізів.
+8 травня 2022 року він випустив [*LUNATIC*](/releases#release-lunatic), свій перший трек у жанрі [phonk](https://en.wikipedia.org/wiki/Phonk). Phonk став основним напрямом його ранніх релізів.
 
-Його звучання почало змінюватися з [*DON’T STOP*](/releases.html#release-don-t-stop) у грудні 2023 року. У 2024 році він випустив свій перший повноформатний альбом, [*GET IT, Vol.1*](/releases.html#release-get-it-vol-1). До нього увійшов *GOT ME UP 2*, пізніше найуспішніший його трек. 28 березня 2025 року він випустив [*BREAKPOINT Mixtape*](/releases.html#release-breakpoint-mixtape). Після нього він почав досліджувати Brazilian Phonk, хаус і [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).[\[2\]](#ref-2)[\[5\]](#ref-5)[\[6\]](#ref-6)[\[7\]](#ref-7)
+Його звучання почало змінюватися з [*DON’T STOP*](/releases#release-don-t-stop) у грудні 2023 року. У 2024 році він випустив свій перший повноформатний альбом, [*GET IT, Vol.1*](/releases#release-get-it-vol-1). До нього увійшов *GOT ME UP 2*, пізніше найуспішніший його трек. 28 березня 2025 року він випустив [*BREAKPOINT Mixtape*](/releases#release-breakpoint-mixtape). Після нього він почав досліджувати Brazilian Phonk, хаус і [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).[\[2\]](#ref-2)[\[5\]](#ref-5)[\[6\]](#ref-6)[\[7\]](#ref-7)
 
 **П’ять років зростання**
 

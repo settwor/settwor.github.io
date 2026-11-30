@@ -27,4 +27,4 @@ El 4 de septiembre de 2026, [SE TU QUER](https://open.spotify.com/album/4G27W8LQ
 
 Authentic Records se había puesto en contacto con SETTWOR porque la versión original usaba la voz de Mc Baiano sin acreditarlo como artista invitado. Las partes lo hablaron y acordaron una nueva versión con Mc Baiano acreditado.
 
-Es la primera colaboración de SETTWOR con otro artista en [cinco años lanzando música](/es/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/).[\[2\]](#ref-2)[\[3\]](#ref-3) El tema aparece entre [todos los lanzamientos de SETTWOR](/releases.html#release-se-tu-quer).
+Es la primera colaboración de SETTWOR con otro artista en [cinco años lanzando música](/es/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/).[\[2\]](#ref-2)[\[3\]](#ref-3) El tema aparece entre [todos los lanzamientos de SETTWOR](/releases#release-se-tu-quer).

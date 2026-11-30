@@ -4,11 +4,11 @@ rail: releases
 ---
 {%- comment -%}
   A page with the words of one song. Files live in the folder "lyrics" (Pages CMS: "Lyrics").
-  The release window on /releases.html finds the page by the track name and shows a "Lyrics"
+  The release window on /releases finds the page by the track name and shows a "Lyrics"
   button next to it (versions like "(sped up)" or "(slowed)" open the same page).
 {%- endcomment -%}
 <article class="lyrics">
-    <p class="back">{% include back-link.html href="/releases.html" label="Releases" lkey="menu_releases" %}</p>
+    <p class="back">{% include back-link.html href="/releases" label="Releases" lkey="menu_releases" %}</p>
 
     <header class="page-head">
         <h1 class="page-head__title">{{ page.title }}</h1>
@@ -24,5 +24,5 @@ rail: releases
     </div>
     {%- endif %}
 
-    <p class="lyrics__back">{% include back-link.html href="/releases.html" label="Releases" lkey="menu_releases" %}</p>
+    <p class="lyrics__back">{% include back-link.html href="/releases" label="Releases" lkey="menu_releases" %}</p>
 </article>

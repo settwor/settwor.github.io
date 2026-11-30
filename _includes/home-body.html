@@ -14,7 +14,7 @@
 {%- assign hb_lab = home.labels -%}
 {%- include i18n-urls.html lang=hb_l -%}
 {%- assign first_bio = site.bio | sort: "order" | first -%}
-{%- assign hb_bio = first_bio.url -%}{%- assign hb_biolink = " data-bio-link" -%}
+{%- assign hb_bio = first_bio.url | replace: ".html", "" -%}{%- assign hb_biolink = " data-bio-link" -%}
 {%- assign hb_rt = page.releases_total -%}
 {%- if hb_l != "en" -%}
 {%- assign hb_bio = i18n_bio -%}{%- assign hb_biolink = "" -%}
@@ -70,7 +70,7 @@
                 {%- assign hb_t1 = hb_kl.releases | replace: "{y}", hb_fy | replace: "{n}", hb_n -%}
                 {%- assign hb_t2 = "" -%}
                 {%- if ft_this > 0 -%}{%- assign hb_t2 = hb_kl.this_year | replace: "{y}", ft_year | replace: "{n}", ft_this -%}{%- endif -%}
-                <p class="callout callout--key">{{ hb_kl.intro }}. {{ hb_t1 }}{{ hb_t2 }}.{% if ft_top %}{%- assign hb_r1 = hb_kl.rank_phonk | replace: "{p}", ft_top.lt_phonk_place -%}{%- assign hb_r2 = "" -%}{%- if ft_top.lt_bphonk_place -%}{%- assign hb_r2 = hb_kl.rank_bphonk | replace: "{p}", ft_top.lt_bphonk_place -%}{%- assign hb_r2 = hb_kl.join | append: hb_r2 -%}{%- endif -%}{%- capture hb_snap %}{% include i18n-date.html d=ft_top.lt_snapshot_iso lang=hb_l %}{% endcapture -%} <a href="{{ i18n_u_top }}"{% if i18n_u_top == "/top-phonk-artist.html" %} hreflang="en"{% endif %}>{{ hb_r1 }}{{ hb_r2 }}{{ hb_kl.on_pandora }}</a> ({% assign lq_home_body_1 = "{date}" %}{{ hb_kl.source | replace: lq_home_body_1, hb_snap }}).{% endif %}</p>
+                <p class="callout callout--key">{{ hb_kl.intro }}. {{ hb_t1 }}{{ hb_t2 }}.{% if ft_top %}{%- assign hb_r1 = hb_kl.rank_phonk | replace: "{p}", ft_top.lt_phonk_place -%}{%- assign hb_r2 = "" -%}{%- if ft_top.lt_bphonk_place -%}{%- assign hb_r2 = hb_kl.rank_bphonk | replace: "{p}", ft_top.lt_bphonk_place -%}{%- assign hb_r2 = hb_kl.join | append: hb_r2 -%}{%- endif -%}{%- capture hb_snap %}{% include i18n-date.html d=ft_top.lt_snapshot_iso lang=hb_l %}{% endcapture -%} <a href="{{ i18n_u_top }}"{% if i18n_u_top == "/top-phonk-artist" %} hreflang="en"{% endif %}>{{ hb_r1 }}{{ hb_r2 }}{{ hb_kl.on_pandora }}</a> ({% assign lq_home_body_1 = "{date}" %}{{ hb_kl.source | replace: lq_home_body_1, hb_snap }}).{% endif %}</p>
                 {%- endif %}
                 {%- endif %}
                 {%- if home.callout and home.callout != "" %}

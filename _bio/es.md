@@ -137,7 +137,7 @@ sources:
   url: "/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/"
   site: "settwor.com.pl — noticia"
 - title: "Todos los lanzamientos de SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 external_title: "Enlaces externos"
 external:
@@ -160,10 +160,10 @@ external:
   url: "/"
   desc: "noticias, lanzamientos y fotos"
 - name: "Todos los lanzamientos de SETTWOR"
-  url: "/releases.html"
+  url: "/releases"
   desc: ""
 - name: "Fotografías de SETTWOR"
-  url: "/photo.html"
+  url: "/photo"
   desc: "uso libre citando al autor"
 - name: "Creative Commons BY 4.0"
   url: "https://creativecommons.org/licenses/by/4.0/"
@@ -188,7 +188,7 @@ external:
 
 SETTWOR es un productor musical que trabaja con [phonk](https://en.wikipedia.org/wiki/Phonk), [funk brasileño](https://en.wikipedia.org/wiki/Funk_carioca) y [música electrónica de baile](https://en.wikipedia.org/wiki/Electronic_dance_music). Es originario de [Kryvyi Rih](https://en.wikipedia.org/wiki/Kryvyi_Rih), [Ucrania](https://en.wikipedia.org/wiki/Ukraine), y en 2022 se mudó a [Polonia](https://en.wikipedia.org/wiki/Poland). Se le conoce sobre todo por su música, su canal de [YouTube](https://youtube.com/c/settwor) y los cortos vídeos de [TikTok](https://en.wikipedia.org/wiki/TikTok) con sus temas.[\[1\]](#ref-1)[\[14\]](#ref-14)[\[15\]](#ref-15)
 
-En [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio), SETTWOR es uno de los artistas de phonk que más se escuchan. Sus temas suman reproducciones de forma constante y siguen llegando a nuevos oyentes.[\[2\]](#ref-2) SETTWOR es un artista activo y de rápido crecimiento. En abril de 2025 ocupó el puesto 6 entre los artistas de phonk en Pandora, y en el [ranking de Ledgertone](/top-phonk-artist.html) del 27 de octubre de 2026 ocupa el puesto 13 en Phonk y el puesto 22 en Brazilian Phonk.
+En [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio), SETTWOR es uno de los artistas de phonk que más se escuchan. Sus temas suman reproducciones de forma constante y siguen llegando a nuevos oyentes.[\[2\]](#ref-2) SETTWOR es un artista activo y de rápido crecimiento. En abril de 2025 ocupó el puesto 6 entre los artistas de phonk en Pandora, y en el [ranking de Ledgertone](/top-phonk-artist) del 27 de octubre de 2026 ocupa el puesto 13 en Phonk y el puesto 22 en Brazilian Phonk.
 
 ### Información personal
 
@@ -212,7 +212,7 @@ En 2018, SETTWOR empezó a aprender producción musical desde cero. Todo comenz�
 
 En 2020 adoptó el nombre artístico SETTWOR y creó un canal de [YouTube](https://youtube.com/c/settwor) con el mismo nombre para compartir su trabajo y su futura música.[\[3\]](#ref-3)
 
-Su primer lanzamiento, «[Light Wave](/releases.html#release-light-wave)», salió en 2021, tras muchas pruebas y errores.[\[19\]](#ref-19)[\[20\]](#ref-20) El primer tema del género [phonk](https://en.wikipedia.org/wiki/Phonk), [Lunatic](/releases.html#release-lunatic), llegó el 8 de mayo de 2022.[\[3\]](#ref-3)
+Su primer lanzamiento, «[Light Wave](/releases#release-light-wave)», salió en 2021, tras muchas pruebas y errores.[\[19\]](#ref-19)[\[20\]](#ref-20) El primer tema del género [phonk](https://en.wikipedia.org/wiki/Phonk), [Lunatic](/releases#release-lunatic), llegó el 8 de mayo de 2022.[\[3\]](#ref-3)
 
 SETTWOR recibió a sus primeros oyentes con mucha calidez: le parecía casi imposible que alguien escuchara su música. Cada reproducción le daba esperanza de que su trabajo pudiera gustar a la gente y le animaba a seguir. Ha dicho a menudo cuánto valora a cada oyente: significan para él más de lo que se puede imaginar.
 
@@ -220,9 +220,9 @@ SETTWOR recibió a sus primeros oyentes con mucha calidez: le parecía casi impo
 
 De 2021 a 2025, SETTWOR fue ganando experiencia y publicando cada vez más temas. Casi no tenía audiencia. Se centró en aprender y en encontrar su propio sonido, y el phonk siguió siendo su género principal.
 
-El 9 de febrero de 2023 publicó el tema [GOT ME UP](/releases.html#release-got-me-up). Más tarde, con el álbum [GET IT, Vol.1](/releases.html#release-get-it-vol-1), cuando ya tenía más experiencia y dominio técnico, presentó una versión reelaborada, [GOT ME UP 2](/releases.html#release-get-it-vol-1). Con el tiempo GOT ME UP 2 se convirtió en su lanzamiento más exitoso, muy por delante de sus otras obras en reproducciones.[\[6\]](#ref-6)[\[20\]](#ref-20)
+El 9 de febrero de 2023 publicó el tema [GOT ME UP](/releases#release-got-me-up). Más tarde, con el álbum [GET IT, Vol.1](/releases#release-get-it-vol-1), cuando ya tenía más experiencia y dominio técnico, presentó una versión reelaborada, [GOT ME UP 2](/releases#release-get-it-vol-1). Con el tiempo GOT ME UP 2 se convirtió en su lanzamiento más exitoso, muy por delante de sus otras obras en reproducciones.[\[6\]](#ref-6)[\[20\]](#ref-20)
 
-El 15 de diciembre de 2023 salió [DON'T STOP](/releases.html#release-don-t-stop). Sonaba claramente distinto de sus lanzamientos anteriores de phonk y apuntaba a una nueva dirección. Fue el primer giro claro en su trabajo. Siguió con el phonk, pero cambiaron el estilo y el enfoque de producción, y puso el foco en los álbumes en lugar de en sencillos sueltos. Desde entonces experimenta con distintos estilos, y lo sigue haciendo.[\[20\]](#ref-20)
+El 15 de diciembre de 2023 salió [DON'T STOP](/releases#release-don-t-stop). Sonaba claramente distinto de sus lanzamientos anteriores de phonk y apuntaba a una nueva dirección. Fue el primer giro claro en su trabajo. Siguió con el phonk, pero cambiaron el estilo y el enfoque de producción, y puso el foco en los álbumes en lugar de en sencillos sueltos. Desde entonces experimenta con distintos estilos, y lo sigue haciendo.[\[20\]](#ref-20)
 
 ### Música y vida
 
@@ -232,15 +232,15 @@ A SETTWOR le gustaba y a la vez le molestaba lo mucho que la música se había m
 
 ### 2025
 
-Antes de publicar su mixtape [BREAKPOINT Mixtape](/releases.html#release-breakpoint-mixtape) el 28 de marzo de 2025, SETTWOR decidió promocionar sus temas más que nunca. También insinuó que podía dejar el phonk, en parte o del todo, para probar otras direcciones. Así fue: el mixtape trajo un cambio de estilo y un paso hacia otros sonidos. Ahora trabaja en temas más cercanos al [funk brasileño](https://en.wikipedia.org/wiki/Funk_carioca), el house y el [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).[\[5\]](#ref-5)
+Antes de publicar su mixtape [BREAKPOINT Mixtape](/releases#release-breakpoint-mixtape) el 28 de marzo de 2025, SETTWOR decidió promocionar sus temas más que nunca. También insinuó que podía dejar el phonk, en parte o del todo, para probar otras direcciones. Así fue: el mixtape trajo un cambio de estilo y un paso hacia otros sonidos. Ahora trabaja en temas más cercanos al [funk brasileño](https://en.wikipedia.org/wiki/Funk_carioca), el house y el [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).[\[5\]](#ref-5)
 
-Poco después del mixtape, el tema [GOT ME UP 2](/releases.html#release-get-it-vol-1) de su álbum anterior [GET IT, Vol.1](/releases.html#release-get-it-vol-1) alcanzó el mayor número de reproducciones en la historia de SETTWOR, y sigue creciendo. Cada vez más canciones suyas ganan atención, reproducciones y puestos en listas de reproducción.[\[6\]](#ref-6)
+Poco después del mixtape, el tema [GOT ME UP 2](/releases#release-get-it-vol-1) de su álbum anterior [GET IT, Vol.1](/releases#release-get-it-vol-1) alcanzó el mayor número de reproducciones en la historia de SETTWOR, y sigue creciendo. Cada vez más canciones suyas ganan atención, reproducciones y puestos en listas de reproducción.[\[6\]](#ref-6)
 
-El 26 de septiembre de 2025 salió [OG KILLIN'](/releases.html#release-og-killin), un tema de bajos agresivo y rápido. Tiene la energía cruda del phonk de la vieja escuela en su mejor momento, el sonido que enamoró a los fans del género, y es un homenaje al phonk legendario y auténtico.[\[20\]](#ref-20)
+El 26 de septiembre de 2025 salió [OG KILLIN'](/releases#release-og-killin), un tema de bajos agresivo y rápido. Tiene la energía cruda del phonk de la vieja escuela en su mejor momento, el sonido que enamoró a los fans del género, y es un homenaje al phonk legendario y auténtico.[\[20\]](#ref-20)
 
 Para el propio artista fue una sorpresa, pero en los primeros días tras el lanzamiento el tema alcanzó cifras récord de reproducciones. El interés de los oyentes por el phonk clásico de la vieja escuela seguía ahí.
 
-El 12 de diciembre de 2025 salió [NOITE SELVAGEM](/releases.html#release-noite-selvagem), su primer tema de funk brasileño. El lanzamiento abrió una nueva dirección en su música y mostró su interés por probar distintos sonidos y estilos.[\[7\]](#ref-7)
+El 12 de diciembre de 2025 salió [NOITE SELVAGEM](/releases#release-noite-selvagem), su primer tema de funk brasileño. El lanzamiento abrió una nueva dirección en su música y mostró su interés por probar distintos sonidos y estilos.[\[7\]](#ref-7)
 
 A finales de 2025, SETTWOR se interesó por el funk brasileño y publicó dos temas en ese estilo. El comienzo de 2026 también fue de funk, y hasta la primavera fue el único género que publicó. Según el artista, en ese periodo probaba cómo recibiría su audiencia el funk brasileño. Dijo que no planea pasarse del todo al género: para él es un experimento, porque el funk brasileño no es su dirección principal.[\[15\]](#ref-15)[\[20\]](#ref-20)
 
@@ -258,23 +258,23 @@ El 10 de octubre de 2026 salió [Toma Jatada](https://open.spotify.com/album/00W
 
 ### Serie de lanzamientos
 
-Con [OG KILLIN'](/releases.html#release-og-killin), SETTWOR puso en marcha una serie regular de lanzamientos: un tema nuevo cada dos viernes, es decir, dos lanzamientos al mes. En la serie han salido temas como OG KILLIN', [Ball Hard](/releases.html#release-ball-hard), [anguish✟](/releases.html#release-anguish), [Disco 00](/releases.html#release-disco-00), [THE TROOPER](/releases.html#release-the-trooper), [PIT STOP](/releases.html#release-pit-stop), [NOITE SELVAGEM](/releases.html#release-noite-selvagem), [MENTE LOUCA](/releases.html#release-mente-louca), [SE TU QUER](/releases.html#release-se-tu-quer), [GUARDA CHUVA](/releases.html#release-guarda-chuva), [BATE NA PICA](/releases.html#release-bate-na-pica), [ENTÃO CHUPA](/releases.html#release-entao-chupa), [MEU BONECO](/releases.html#release-meu-boneco), [GOT ME UP (Deluxe)](/releases.html#release-got-me-up-deluxe), [BRUMA AURA](/releases.html#release-bruma-aura) y [XEREQUINHA NERVOSA](/releases.html#release-xerequinha-nervosa). Tras «XEREQUINHA NERVOSA», SETTWOR pausó la serie.[\[11\]](#ref-11)[\[12\]](#ref-12)[\[20\]](#ref-20)
+Con [OG KILLIN'](/releases#release-og-killin), SETTWOR puso en marcha una serie regular de lanzamientos: un tema nuevo cada dos viernes, es decir, dos lanzamientos al mes. En la serie han salido temas como OG KILLIN', [Ball Hard](/releases#release-ball-hard), [anguish✟](/releases#release-anguish), [Disco 00](/releases#release-disco-00), [THE TROOPER](/releases#release-the-trooper), [PIT STOP](/releases#release-pit-stop), [NOITE SELVAGEM](/releases#release-noite-selvagem), [MENTE LOUCA](/releases#release-mente-louca), [SE TU QUER](/releases#release-se-tu-quer), [GUARDA CHUVA](/releases#release-guarda-chuva), [BATE NA PICA](/releases#release-bate-na-pica), [ENTÃO CHUPA](/releases#release-entao-chupa), [MEU BONECO](/releases#release-meu-boneco), [GOT ME UP (Deluxe)](/releases#release-got-me-up-deluxe), [BRUMA AURA](/releases#release-bruma-aura) y [XEREQUINHA NERVOSA](/releases#release-xerequinha-nervosa). Tras «XEREQUINHA NERVOSA», SETTWOR pausó la serie.[\[11\]](#ref-11)[\[12\]](#ref-12)[\[20\]](#ref-20)
 
 ## Obras destacadas
 
-- [Light Wave](/releases.html#release-light-wave) (2021): el tema debut de SETTWOR, con el que empezó su carrera musical.
-- [LUNATIC](/releases.html#release-lunatic) (2022): su primer lanzamiento del género [phonk](https://en.wikipedia.org/wiki/Phonk).
-- [GET IT, Vol.1](/releases.html#release-get-it-vol-1) (álbum, 2024): el primer álbum completo de SETTWOR.
-- [GOT ME UP 2](/releases.html#release-get-it-vol-1) (2024): el primer tema del artista que logró un número significativo de reproducciones.
-- [BREAKPOINT Mixtape](/releases.html#release-breakpoint-mixtape) (2025): el lanzamiento con el que empezó un cambio en su estilo musical principal y un alejamiento parcial del phonk.
-- [NOITE SELVAGEM](/releases.html#release-noite-selvagem) (2025): el primer tema de SETTWOR del género [funk brasileño](https://en.wikipedia.org/wiki/Funk_carioca).
-- [SE TU QUER](/releases.html#release-se-tu-quer) (2026): el primer trabajo de SETTWOR con otro artista.
+- [Light Wave](/releases#release-light-wave) (2021): el tema debut de SETTWOR, con el que empezó su carrera musical.
+- [LUNATIC](/releases#release-lunatic) (2022): su primer lanzamiento del género [phonk](https://en.wikipedia.org/wiki/Phonk).
+- [GET IT, Vol.1](/releases#release-get-it-vol-1) (álbum, 2024): el primer álbum completo de SETTWOR.
+- [GOT ME UP 2](/releases#release-get-it-vol-1) (2024): el primer tema del artista que logró un número significativo de reproducciones.
+- [BREAKPOINT Mixtape](/releases#release-breakpoint-mixtape) (2025): el lanzamiento con el que empezó un cambio en su estilo musical principal y un alejamiento parcial del phonk.
+- [NOITE SELVAGEM](/releases#release-noite-selvagem) (2025): el primer tema de SETTWOR del género [funk brasileño](https://en.wikipedia.org/wiki/Funk_carioca).
+- [SE TU QUER](/releases#release-se-tu-quer) (2026): el primer trabajo de SETTWOR con otro artista.
 
 ## Historia de los temas
 
 ### GOT ME UP 2
 
-El 3 de abril de 2025, [GOT ME UP 2](/releases.html#release-get-it-vol-1), del álbum [GET IT, Vol.1](/releases.html#release-get-it-vol-1), alcanzó las 100 000 reproducciones en [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio). En ese momento fue uno de los mejores resultados de SETTWOR.[\[6\]](#ref-6)
+El 3 de abril de 2025, [GOT ME UP 2](/releases#release-get-it-vol-1), del álbum [GET IT, Vol.1](/releases#release-get-it-vol-1), alcanzó las 100 000 reproducciones en [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio). En ese momento fue uno de los mejores resultados de SETTWOR.[\[6\]](#ref-6)
 
 Varios meses después, el 22 de julio de 2025, el tema superó las 500 000 reproducciones y pasó a ser un lanzamiento clave en la carrera del artista.
 
@@ -286,9 +286,9 @@ Las reproducciones siguen sumándose y muchos oyentes vuelven a escuchar el tema
 
 ### GOT ME UP (Deluxe)
 
-Para celebrar el segundo aniversario del álbum [GET IT, Vol.1](/releases.html#release-get-it-vol-1), así como el éxito de su tema más popular en ese momento, [GOT ME UP 2](/releases.html#release-get-it-vol-1), SETTWOR publicó [GOT ME UP (Deluxe)](/releases.html#release-got-me-up-deluxe) el 15 de marzo de 2026.[\[10\]](#ref-10)
+Para celebrar el segundo aniversario del álbum [GET IT, Vol.1](/releases#release-get-it-vol-1), así como el éxito de su tema más popular en ese momento, [GOT ME UP 2](/releases#release-get-it-vol-1), SETTWOR publicó [GOT ME UP (Deluxe)](/releases#release-got-me-up-deluxe) el 15 de marzo de 2026.[\[10\]](#ref-10)
 
-El álbum incluye la versión original de [GOT ME UP](/releases.html#release-got-me-up), una versión actualizada y mejorada, [GOT ME UP (Alternate Mix)](/releases.html#release-got-me-up-deluxe), el tema GOT ME UP 2, su versión mejorada [GOT ME UP 2 (Alternate Mix)](/releases.html#release-got-me-up-deluxe), así como dos versiones adicionales de cada tema: las ediciones Slowed y Sped Up.[\[10\]](#ref-10)
+El álbum incluye la versión original de [GOT ME UP](/releases#release-got-me-up), una versión actualizada y mejorada, [GOT ME UP (Alternate Mix)](/releases#release-got-me-up-deluxe), el tema GOT ME UP 2, su versión mejorada [GOT ME UP 2 (Alternate Mix)](/releases#release-got-me-up-deluxe), así como dos versiones adicionales de cada tema: las ediciones Slowed y Sped Up.[\[10\]](#ref-10)
 
 En total, el álbum contiene 12 temas.
 
@@ -298,7 +298,7 @@ GOT ME UP (Alternate Mix) y GOT ME UP 2 (Alternate Mix) suenan claramente mejor 
 
 ### Otros temas
 
-El tema [PIT STOP](/releases.html#release-pit-stop) se convirtió en el lanzamiento de más rápido crecimiento en la historia de SETTWOR durante su primera semana. Más tarde, [SE TU QUER](/releases.html#release-se-tu-quer) marcó un nuevo récord al alcanzar 1000 reproducciones en [Spotify](https://open.spotify.com/artist/5BD8hsAGp1fwJKcnlQWjGf) en 6 días y 10 000 en 36 días. [XEREQUINHA NERVOSA](/releases.html#release-xerequinha-nervosa) mejoró esa marca: 10 000 reproducciones en solo 11 días.[\[8\]](#ref-8)[\[11\]](#ref-11)[\[12\]](#ref-12)
+El tema [PIT STOP](/releases#release-pit-stop) se convirtió en el lanzamiento de más rápido crecimiento en la historia de SETTWOR durante su primera semana. Más tarde, [SE TU QUER](/releases#release-se-tu-quer) marcó un nuevo récord al alcanzar 1000 reproducciones en [Spotify](https://open.spotify.com/artist/5BD8hsAGp1fwJKcnlQWjGf) en 6 días y 10 000 en 36 días. [XEREQUINHA NERVOSA](/releases#release-xerequinha-nervosa) mejoró esa marca: 10 000 reproducciones en solo 11 días.[\[8\]](#ref-8)[\[11\]](#ref-11)[\[12\]](#ref-12)
 
 ### Historial de reproducciones
 

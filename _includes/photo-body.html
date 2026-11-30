@@ -65,7 +65,7 @@
 
         {%- endif %}
         {%- if ph_keys.size > 0 %}
-        <p class="gallery__note">{{ ph_t.note_a | default: "All photographs © SETTWOR, licensed under" }} <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>{{ ph_t.note_b | default: ": free to share and adapt with credit." }} <a href="/license.html">{{ ph_t.note_credit | default: "How to give credit" }}</a>.</p>
+        <p class="gallery__note">{{ ph_t.note_a | default: "All photographs © SETTWOR, licensed under" }} <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>{{ ph_t.note_b | default: ": free to share and adapt with credit." }} <a href="/license">{{ ph_t.note_credit | default: "How to give credit" }}</a>.</p>
         {%- endif %}
 
 <!-- Structured data: every photo with its license (lets Google mark them as licensable). -->

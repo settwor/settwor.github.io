@@ -20,11 +20,11 @@ sources:
   url: "/pl/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/"
   site: "settwor.com.pl"
 - title: "Biografia SETTWOR"
-  url: "/bioPL.html"
+  url: "/bioPL"
   site: "settwor.com.pl"
 ---
 4 września 2026 roku [SE TU QUER](https://open.spotify.com/album/4G27W8LQxr3H8mROcotpUQ) zostało wznowione przez Authentic Records jako współpraca SETTWOR i Mc Baiano.[\[1\]](#ref-1)
 
 Authentic Records skontaktowało się z SETTWOR, ponieważ oryginalna wersja wykorzystywała wokal Mc Baiano bez wymienienia go jako artysty gościnnego. Strony porozmawiały i uzgodniły nową wersję z podanym Mc Baiano.
 
-To pierwsza współpraca SETTWOR z innym artystą w [pięć lat wydawania muzyki](/pl/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/).[\[2\]](#ref-2)[\[3\]](#ref-3) Utwór znajduje się wśród [wszystkich wydań SETTWOR](/releases.html#release-se-tu-quer).
+To pierwsza współpraca SETTWOR z innym artystą w [pięć lat wydawania muzyki](/pl/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/).[\[2\]](#ref-2)[\[3\]](#ref-3) Utwór znajduje się wśród [wszystkich wydań SETTWOR](/releases#release-se-tu-quer).

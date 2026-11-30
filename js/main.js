@@ -434,7 +434,7 @@
             '<button class="lightbox__btn lightbox__btn--close" type="button" aria-label="' + S('close', 'Close') + '">&times;</button>' +
             '<button class="lightbox__btn lightbox__btn--prev" type="button" aria-label="' + S('prev-photo', 'Previous photo') + '">&lsaquo;</button>' +
             '<button class="lightbox__btn lightbox__btn--next" type="button" aria-label="' + S('next-photo', 'Next photo') + '">&rsaquo;</button>' +
-            '<p class="lightbox__bar">&copy; SETTWOR &middot; <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> &middot; <a href="' + S('license-url', '/license.html') + '">' + S('credit', 'How to give credit') + '</a></p>';
+            '<p class="lightbox__bar">&copy; SETTWOR &middot; <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> &middot; <a href="' + S('license-url', '/license') + '">' + S('credit', 'How to give credit') + '</a></p>';
         document.body.appendChild(viewer);
         var pic = viewer.querySelector('.lightbox__img');
         pic.draggable = false;

@@ -4,7 +4,7 @@
   An entry with "legacy_url" links straight to the old page.
 {%- endcomment -%}
 {%- assign nc_post = include.post -%}
-{%- assign nc_href = nc_post.legacy_url | default: nc_post.url -%}
+{%- assign nc_href = nc_post.legacy_url | default: nc_post.url | replace: ".html", "" -%}
 {%- assign nc_thumb = "" -%}
 {%- if nc_post.image and nc_post.image != "" -%}
 {%- capture nc_thumb -%}{% include image-url.html src=nc_post.image %}{%- endcapture -%}

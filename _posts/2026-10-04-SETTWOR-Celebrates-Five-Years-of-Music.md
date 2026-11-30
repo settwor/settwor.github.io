@@ -12,10 +12,10 @@ sources:
   url: "https://open.spotify.com/album/3UrdnEuxVtAhYsTRBQ3ueO"
   site: "Spotify"
 - title: "All SETTWOR releases"
-  url: "/releases.html"
+  url: "/releases"
   site: "settwor.com.pl"
 - title: "SETTWOR Biography"
-  url: "/bio.html"
+  url: "/bio"
   site: "settwor.com.pl"
 - title: "SETTWOR — YouTube channel"
   url: "https://youtube.com/c/settwor"
@@ -32,7 +32,7 @@ sources:
 ---
 On October 4, 2026, it had been five years since SETTWOR released [*Light Wave*](https://open.spotify.com/album/3UrdnEuxVtAhYsTRBQ3ueO), his first official track. Daniil Shulha was 14 when it came out on October 4, 2021.[\[1\]](#ref-1)
 
-His interest in music started earlier. [*Light Wave*](/releases.html#release-light-wave) was the first time he officially shared his work.
+His interest in music started earlier. [*Light Wave*](/releases#release-light-wave) was the first time he officially shared his work.
 
 **From simple beats to a music career**
 
@@ -40,13 +40,13 @@ SETTWOR began learning music production from scratch in 2018. He started with si
 
 In 2020 he took the name SETTWOR and opened a [YouTube channel](https://youtube.com/c/settwor). *Light Wave* followed the next year.
 
-As he says in [his biography](/bio.html), hearing that people were listening to his tracks felt almost unreal. Every stream gave him a reason to keep going.
+As he says in [his biography](/bio), hearing that people were listening to his tracks felt almost unreal. Every stream gave him a reason to keep going.
 
 **Finding his sound**
 
-On May 8, 2022, he released [*LUNATIC*](/releases.html#release-lunatic), his first track in the [phonk](https://en.wikipedia.org/wiki/Phonk) genre. Phonk became the main direction of his early releases.
+On May 8, 2022, he released [*LUNATIC*](/releases#release-lunatic), his first track in the [phonk](https://en.wikipedia.org/wiki/Phonk) genre. Phonk became the main direction of his early releases.
 
-His sound began to change with [*DON’T STOP*](/releases.html#release-don-t-stop) in December 2023. In 2024 he released his first full-length album, [*GET IT, Vol.1*](/releases.html#release-get-it-vol-1). It included *GOT ME UP 2*, later his most successful track. On March 28, 2025, he released [*BREAKPOINT Mixtape*](/releases.html#release-breakpoint-mixtape). After it he started exploring Brazilian Phonk, house and [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).[\[2\]](#ref-2)[\[5\]](#ref-5)[\[6\]](#ref-6)[\[7\]](#ref-7)
+His sound began to change with [*DON’T STOP*](/releases#release-don-t-stop) in December 2023. In 2024 he released his first full-length album, [*GET IT, Vol.1*](/releases#release-get-it-vol-1). It included *GOT ME UP 2*, later his most successful track. On March 28, 2025, he released [*BREAKPOINT Mixtape*](/releases#release-breakpoint-mixtape). After it he started exploring Brazilian Phonk, house and [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).[\[2\]](#ref-2)[\[5\]](#ref-5)[\[6\]](#ref-6)[\[7\]](#ref-7)
 
 **Five years of growth**
 
