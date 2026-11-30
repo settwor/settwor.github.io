@@ -12,7 +12,7 @@ sources:
   url: "https://cdra.settwor.com.pl"
   site: "cdra.settwor.com.pl"
 - title: "Award standards"
-  url: "https://cdra.settwor.com.pl/AWARD-STANDARDS.html"
+  url: "https://cdra.settwor.com.pl/AWARD-STANDARDS"
   site: "cdra.settwor.com.pl"
 ---
 On October 27, 2026, [CDRA](https://cdra.settwor.com.pl) went live again. SETTWOR created the project in 2025, and over time it was put on pause. Since then he has improved the site, revised the number of streams required for each award, and changed the design completely. Work on the project continues.[\[1\]](#ref-1)

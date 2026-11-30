@@ -16,7 +16,7 @@ sources:
   url: "https://ledgertone.settwor.com.pl"
   site: "ledgertone.settwor.com.pl"
 - title: "Sobre Ledgertone"
-  url: "https://ledgertone.settwor.com.pl/about.html"
+  url: "https://ledgertone.settwor.com.pl/about"
   site: "ledgertone.settwor.com.pl"
 ---
 SETTWOR lanzó [Ledgertone](https://ledgertone.settwor.com.pl), un ranking independiente de artistas de dos géneros, Phonk y Brazilian Phonk. Los artistas se ordenan por el número de oyentes que tuvieron en Pandora en los últimos 28 días.[\[1\]](#ref-1)

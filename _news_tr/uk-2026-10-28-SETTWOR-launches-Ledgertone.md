@@ -16,7 +16,7 @@ sources:
   url: "https://ledgertone.settwor.com.pl"
   site: "ledgertone.settwor.com.pl"
 - title: "Про Ledgertone"
-  url: "https://ledgertone.settwor.com.pl/about.html"
+  url: "https://ledgertone.settwor.com.pl/about"
   site: "ledgertone.settwor.com.pl"
 ---
 SETTWOR запустив [Ledgertone](https://ledgertone.settwor.com.pl), незалежний рейтинг артистів у двох жанрах, Phonk і Brazilian Phonk. Артисти відсортовані за кількістю слухачів, яку вони мали на Pandora за останні 28 днів.[\[1\]](#ref-1)

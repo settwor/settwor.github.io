@@ -12,7 +12,7 @@ sources:
   url: "https://ledgertone.settwor.com.pl"
   site: "ledgertone.settwor.com.pl"
 - title: "About Ledgertone"
-  url: "https://ledgertone.settwor.com.pl/about.html"
+  url: "https://ledgertone.settwor.com.pl/about"
   site: "ledgertone.settwor.com.pl"
 ---
 SETTWOR launched [Ledgertone](https://ledgertone.settwor.com.pl), an independent ranking of artists in two genres, Phonk and Brazilian Phonk. Artists are sorted by the number of listeners they had on Pandora over the last 28 days.[\[1\]](#ref-1)

@@ -25,7 +25,7 @@
 
             {%- assign tp_x = tp_t.intro_a | default: "This information is from {snapshot}. SETTWOR is a phonk artist and producer from Ukraine based in Poland. In the " -%}
             {%- assign tp_y = tp_t.intro_b | default: ", he is number {phonk_place} in Phonk and number {bphonk_place} in Brazilian Phonk, with {listeners} listeners over 28 days." %}
-            <p>{% include top-phonk-fill.html s=tp_x %}<a href="https://ledgertone.settwor.com.pl/settwor.html" rel="noopener">{{ tp_t.intro_link | default: "Ledgertone ranking of Pandora artists" }}</a>{% include top-phonk-fill.html s=tp_y %}</p>
+            <p>{% include top-phonk-fill.html s=tp_x %}<a href="https://ledgertone.settwor.com.pl/settwor" rel="noopener">{{ tp_t.intro_link | default: "Ledgertone ranking of Pandora artists" }}</a>{% include top-phonk-fill.html s=tp_y %}</p>
 
             <h2>{{ tp_t.numbers_h | default: "The numbers" }}</h2>
             <ul>
@@ -53,7 +53,7 @@
             <ul>
                 <li><a href="https://www.pandora.com/artist/settwor/ARZ4r4pddcgPq3c" rel="noopener">{{ tp_t.more_pandora | default: "SETTWOR on Pandora" }}</a></li>
                 <li><a href="https://open.spotify.com/artist/5BD8hsAGp1fwJKcnlQWjGf" rel="noopener">{{ tp_t.more_spotify | default: "SETTWOR on Spotify" }}</a></li>
-                <li><a href="https://ledgertone.settwor.com.pl/settwor.html" rel="noopener">{{ tp_t.more_lt | default: "SETTWOR on Pandora: 28-day listeners (Ledgertone)" }}</a>{% if i18n_lang == "en" %}, <a href="https://ledgertone.settwor.com.pl/settwor-ru.html" rel="noopener" hreflang="ru" lang="ru">по-русски</a>{% endif %}</li>
+                <li><a href="https://ledgertone.settwor.com.pl/settwor" rel="noopener">{{ tp_t.more_lt | default: "SETTWOR on Pandora: 28-day listeners (Ledgertone)" }}</a>{% if i18n_lang == "en" %}, <a href="https://ledgertone.settwor.com.pl/settwor-ru" rel="noopener" hreflang="ru" lang="ru">по-русски</a>{% endif %}</li>
                 <li><a href="https://ledgertone.settwor.com.pl/" rel="noopener">{{ tp_t.more_full | default: "Full Ledgertone ranking" }}</a></li>
                 <li><a href="{{ i18n_u_streams }}"{{ tp_hl_s }}>{{ tp_t.more_streams | default: "Plays and views on every platform" }}</a>{{ tp_t.more_and | default: " and " }}<a href="{{ i18n_u_releases }}"{{ tp_hl_r }}>{{ tp_t.more_releases | default: "all releases" }}</a></li>
             </ul>
@@ -96,7 +96,7 @@
             "dateModified": {{ tp_src.lt_snapshot_iso | jsonify }},
             "isPartOf": { "@id": "{{ site.url }}/#website" },
             "about": { "@id": "{{ site.url }}/#artist" },
-            "citation": { "@type": "WebPage", "@id": "https://ledgertone.settwor.com.pl/settwor.html#page", "url": "https://ledgertone.settwor.com.pl/settwor.html" },
+            "citation": { "@type": "WebPage", "@id": "https://ledgertone.settwor.com.pl/settwor#page", "url": "https://ledgertone.settwor.com.pl/settwor" },
             "breadcrumb": {
                 "@type": "BreadcrumbList",
                 "itemListElement": [

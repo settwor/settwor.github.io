@@ -68,6 +68,19 @@
             {%- endif %}
         </div>
 
+{%- comment -%}
+  v11.73. Plain links to the song pages. The "Lyrics" buttons of the release window are made by js,
+  so no page had an ordinary link to a song page (search engines found it only through the sitemap).
+{%- endcomment -%}
+{%- assign rl_songs = site.pages | where: "layout", "lyrics" -%}
+{%- if rl_songs.size > 0 %}
+        <p class="lyrics__back">
+            {%- for rl_song in rl_songs %}
+            <a class="btn btn--thin" href="{{ rl_song.url }}">{% include i18n-t.html key="js_lyrics" en="Lyrics" lang=i18n_lang %}: {{ rl_song.title | escape }}</a>
+            {%- endfor %}
+        </p>
+{%- endif %}
+
 {% include lyrics-map.html %}
 
 <!-- Structured data: the list of releases -->

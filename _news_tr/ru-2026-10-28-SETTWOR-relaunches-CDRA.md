@@ -16,7 +16,7 @@ sources:
   url: "https://cdra.settwor.com.pl"
   site: "cdra.settwor.com.pl"
 - title: "Стандарты наград"
-  url: "https://cdra.settwor.com.pl/AWARD-STANDARDS.html"
+  url: "https://cdra.settwor.com.pl/AWARD-STANDARDS"
   site: "cdra.settwor.com.pl"
 ---
 27 октября 2026 года [CDRA](https://cdra.settwor.com.pl) снова заработал. SETTWOR создал проект в 2025 году, а со временем он был поставлен на паузу. С тех пор он улучшил сайт, пересмотрел число стримов, необходимое для каждой награды, и полностью изменил дизайн. Работа над проектом продолжается.[\[1\]](#ref-1)

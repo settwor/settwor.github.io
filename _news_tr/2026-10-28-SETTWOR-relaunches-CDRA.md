@@ -16,7 +16,7 @@ sources:
   url: "https://cdra.settwor.com.pl"
   site: "cdra.settwor.com.pl"
 - title: "Critérios de premiação"
-  url: "https://cdra.settwor.com.pl/AWARD-STANDARDS.html"
+  url: "https://cdra.settwor.com.pl/AWARD-STANDARDS"
   site: "cdra.settwor.com.pl"
 ---
 Em 27 de outubro de 2026, o [CDRA](https://cdra.settwor.com.pl) voltou ao ar. O SETTWOR criou o projeto em 2025, e com o tempo ele ficou em pausa. Desde então, ele melhorou o site, revisou o número de streams exigido para cada prêmio e mudou o design por completo. O trabalho no projeto continua.[\[1\]](#ref-1)

@@ -16,7 +16,7 @@ sources:
   url: "https://cdra.settwor.com.pl"
   site: "cdra.settwor.com.pl"
 - title: "Standardy nagród"
-  url: "https://cdra.settwor.com.pl/AWARD-STANDARDS.html"
+  url: "https://cdra.settwor.com.pl/AWARD-STANDARDS"
   site: "cdra.settwor.com.pl"
 ---
 27 października 2026 roku [CDRA](https://cdra.settwor.com.pl) znów ruszyło. SETTWOR stworzył projekt w 2025 roku, a z czasem został on wstrzymany. Od tamtej pory poprawił stronę, zmienił liczbę streamów wymaganą dla każdej nagrody i całkowicie zmienił design. Prace nad projektem trwają.[\[1\]](#ref-1)
