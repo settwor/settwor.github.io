@@ -81,6 +81,10 @@ exclude:
   - VERSION
   - CHANGELOG.md
   - AI-NOTES.md
+  # internal files of the repository, not pages of the site (v11.74)
+  - start.bat
+  - todo i18n.md
+  - Claude outputs
 
 # Browser push notifications (bell in the corner). Paste the App ID from onesignal.com here
 # (see docs/news-guide-ru.md). While it is empty, nothing is loaded and no bell is shown.
