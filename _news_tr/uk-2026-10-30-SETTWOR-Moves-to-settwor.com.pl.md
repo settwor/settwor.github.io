@@ -18,7 +18,7 @@ permalink: /uk/news/2026/10/SETTWOR-Moves-to-settwor.com.pl/
 - **Ledgertone:** [ledgertone.settwor.com.pl](http://ledgertone.settwor.com.pl)
 - **Усі проєкти:** settwor.com.pl/projects
 
-Повний список проєктів завжди доступний на [settwor.com.pl/projects](https://settwor.com.pl/projects).
+Повний список проєктів завжди доступний на [settwor.com.pl/projects](https://settwor.com.pl/projects/).
 
 **Навіщо переїзд**
 
@@ -30,7 +30,7 @@ permalink: /uk/news/2026/10/SETTWOR-Moves-to-settwor.com.pl/
 
 **Що далі**
 
-Новий домен — це не лише зміна адреси, а й основа для майбутніх проєктів. Нові проєкти SETTWOR запускатимуться на тому самому домені, як піддомени виду [project.settwor.com.pl](http://project.settwor.com.pl), і з’являтимуться на [сторінці проєктів](https://settwor.com.pl/projects) у міру виходу.
+Новий домен — це не лише зміна адреси, а й основа для майбутніх проєктів. Нові проєкти SETTWOR запускатимуться на тому самому домені, як піддомени виду [project.settwor.com.pl](http://project.settwor.com.pl), і з’являтимуться на [сторінці проєктів](https://settwor.com.pl/projects/) у міру виходу.
 
 CDRA, що повернувся 27 жовтня, і Ledgertone, запущений цього місяця, — перші два проєкти на новому домені.
 

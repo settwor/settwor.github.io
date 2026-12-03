@@ -16,7 +16,7 @@ published: true
 - **Ledgertone:** [ledgertone.settwor.com.pl](http://ledgertone.settwor.com.pl)
 - **All projects:** settwor.com.pl/projects
 
-The full list of projects is always available at ++[settwor.com.pl/projects](https://settwor.com.pl/projects)++.
+The full list of projects is always available at ++[settwor.com.pl/projects](https://settwor.com.pl/projects/)++.
 
 **Why the Move**
 
@@ -28,7 +28,7 @@ Old addresses are being replaced by the new ones. Visitors who use the new addre
 
 **What Comes Next**
 
-The new domain is not only a change of address but a base for what follows. New SETTWOR projects will launch on the same domain, as subdomains such as [project.settwor.com.pl](http://project.settwor.com.pl), and will appear on the ++[projects page](https://settwor.com.pl/projects)++ as they are released.
+The new domain is not only a change of address but a base for what follows. New SETTWOR projects will launch on the same domain, as subdomains such as [project.settwor.com.pl](http://project.settwor.com.pl), and will appear on the ++[projects page](https://settwor.com.pl/projects/)++ as they are released.
 
 CDRA, which returned on October 27, and Ledgertone, launched this month, are the first two projects on the new domain.
 

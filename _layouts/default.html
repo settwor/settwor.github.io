@@ -52,7 +52,7 @@
     <meta name="description" content="{{ meta_description | escape }}">
 {%- if page.legacy_url and page.legacy_url != "" %}
     <meta http-equiv="refresh" content="0; url={{ canonical }}">
-{%- elsif page.i18n_ready == false %}
+{%- elsif page.i18n_ready == false or page.url == "/404.html" %}
     <meta name="robots" content="noindex, follow">
 {%- else %}
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -119,6 +119,7 @@
 </head>
 
 <body>
+<!--email_off-->
     <a class="skip-link" href="#main">{%- include i18n-gate.html -%}{% include i18n-t.html key="skip_link" en="Skip to content" lang=i18n_gtl %}</a>
 
     {% include header.html %}
@@ -130,6 +131,7 @@
     {% include consent.html %}
     {% include js-strings.html %}
     {% include push-ask.html %}
+<!--/email_off-->
 </body>
 
 </html>
