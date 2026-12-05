@@ -62,7 +62,7 @@ rail: bio
             {%- for item in page.faq %}
             <details class="faq__item">
                 <summary>{{ item.q }}</summary>
-                <p>{{ item.a }}</p>
+                <p>{{ item.a | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
             </details>
             {%- endfor %}
         </section>
@@ -89,7 +89,7 @@ rail: bio
             "about": { "@id": "{{ site.url }}/#artist" },
             "mainEntity": [
                 {%- for item in page.faq %}
-                { "@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+                { "@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | markdownify | strip_html | strip | jsonify }} } }{% unless forloop.last %},{% endunless %}
                 {%- endfor %}
             ]
         }

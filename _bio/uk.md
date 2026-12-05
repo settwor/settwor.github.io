@@ -37,46 +37,94 @@ highlights:
 - year: '2026'
   text: GOT ME UP 2 набирає 1 000 000 прослуховувань (22 лютого), загальна кількість прослуховувань сягає 2 мільйонів (17 травня).
 - year: '2026'
-  text: 'Перші колаборації: Mc Baiano у SE TU QUER (4 вересня) та MC GW у Toma Jatada (10 жовтня).'
+  text: 'Перші колаборації: Mc Baiano у SE TU QUER (4 вересня) та MC GW у Toma Jatada (10 жовтня). Пізніше MC GW з’являється в перевипуску VINTE E QUATRO (листопад) і в XERECÃO XEREQUINHA (11 грудня).'
+- year: '2026'
+  text: 'Запускає Ledgertone (28 жовтня). Починає створювати Nutaria і лейбл Nutaria Records (1 листопада), запускає Nutaria Sign (27 листопада).'
 faq:
-- q: Хто такий SETTWOR?
-  a: 'SETTWOR родом із Кривого Рогу (Україна), живе в Польщі. Він музичний продюсер: створює фонк, бразильський фанк та танцювальну/електронну музику, треки випускає з 2021 року.'
-- q: Коли народився SETTWOR?
-  a: SETTWOR народився 8 лютого 2007 року.
-- q: Звідки родом SETTWOR?
-  a: SETTWOR родом із Кривого Рогу, Україна.
-- q: Де живе SETTWOR?
-  a: SETTWOR живе в Польщі, куди переїхав у 2022 році.
-- q: У яких жанрах SETTWOR створює треки?
-  a: 'Основні жанри: фонк і бразильський фанк.'
-- q: Який трек SETTWOR найпопулярніший?
-  a: GOT ME UP 2 з альбому GET IT, Vol.1. 22 лютого 2026 року він подолав 1 000 000 прослуховувань на всіх платформах. Більше прослуховувань немає в жодного іншого релізу артиста.
-- q: Коли SETTWOR випустив перший трек?
-  a: У 2021 році, трек «Light Wave». Псевдонім SETTWOR і канал на YouTube з’явилися у 2020 році.
-- q: Коли вийшов перший фонк-трек SETTWOR?
-  a: 8 травня 2022 року, трек «LUNATIC».
-- q: Який перший альбом SETTWOR?
-  a: GET IT, Vol.1 (2024), перший повноформатний альбом. 28 березня 2025 року вийшов мікстейп BREAKPOINT Mixtape.
-- q: Чи робить SETTWOR бразильський фанк?
-  a: Так. Перший трек у цьому жанрі, «NOITE SELVAGEM», вийшов 12 грудня 2025 року. Артист називає це експериментом і не планує повністю переходити на бразильський фанк.
-- q: З ким співпрацював SETTWOR?
-  a: 'З Mc Baiano: перевипуск «SE TU QUER» (4 вересня 2026). З MC GW: трек «Toma Jatada» (10 жовтня 2026). Обидва релізи вийшли за підтримки Authentic Records.'
-- q: Скільки прослуховувань у SETTWOR?
-  a: Загальна кількість прослуховувань перевищила 1 мільйон 21 жовтня 2025 року і 2 мільйони 17 травня 2026 року (від першого релізу у 2021 році).
-- q: Чи є у SETTWOR канал на YouTube?
-  a: 'Так: youtube.com/c/settwor. Канал створено у 2020 році, з 2 листопада 2022 року він має статус офіційного каналу музиканта, на ньому понад 600 відео, а 9 липня 2024 року перегляди перевищили 10 мільйонів.'
-- q: Чи випускає SETTWOR музику регулярно?
-  a: 'У вересні 2025 року він запустив серію релізів: новий трек кожної другої п’ятниці. Після «XEREQUINHA NERVOSA» серію поставлено на паузу.'
-- q: Де слухати SETTWOR?
-  a: У Spotify, Apple Music, YouTube та на інших платформах. Посилання на кожен реліз є на сторінці Releases цього сайту.
-- q: Які офіційні соцмережі у SETTWOR?
-  a: Spotify, YouTube (youtube.com/c/settwor), Instagram (instagram.com/settwor) і Telegram (settw0r.t.me). Усі посилання зібрано на цьому сайті.
-- q: Чи можна використовувати фотографії SETTWOR?
-  a: Так. Фотографії на цьому сайті можна вільно використовувати із зазначенням автора за ліцензією Creative Commons BY 4.0. Як правильно вказати автора, пояснює сторінка ліцензії фото.
-- q: Яка пошта для зв’язку з SETTWOR?
-  a: settwor@gmail.com
-- q: Який зріст у SETTWOR?
-  a: 173 см
+- q: 'Хто такий SETTWOR?'
+  a: 'SETTWOR — артист і продюсер родом із [Кривого Рогу](https://en.wikipedia.org/wiki/Kryvyi_Rih) (Україна), живе в Польщі. Пише [фонк](https://en.wikipedia.org/wiki/Phonk), [бразильський фанк](https://en.wikipedia.org/wiki/Funk_carioca) і танцювальну електронну музику, треки випускає з 2021 року.'
+- q: 'Коли народився SETTWOR?'
+  a: 'SETTWOR народився 8 лютого 2007 року.'
+- q: 'Звідки родом SETTWOR?'
+  a: 'SETTWOR родом із [Кривого Рогу](https://en.wikipedia.org/wiki/Kryvyi_Rih), Україна.'
+- q: 'Де живе SETTWOR?'
+  a: 'SETTWOR живе в Польщі, куди переїхав у 2022 році.'
+- q: 'Чим SETTWOR займався до музики?'
+  a: 'Програмуванням. У дитинстві він довго вивчав мови програмування, потім змінив кілька хобі й зрештою зайнявся музикою.'
+- q: 'Коли SETTWOR почав займатися музикою?'
+  a: 'У 2018 році. Спочатку він робив прості біти, а перший реліз, «[Light Wave](/uk/releases/#release-light-wave)», випустив у 2021 році.'
+- q: 'Чи навчався SETTWOR музиці?'
+  a: 'Ні, він вчився сам: експериментував і сидів над треками по багато годин. Пізніше він казав, що із задоволенням вивчав би музику професійно.'
+- q: 'У яких жанрах SETTWOR пише треки?'
+  a: 'Основні жанри — [фонк](https://en.wikipedia.org/wiki/Phonk) і [бразильський фанк](https://en.wikipedia.org/wiki/Funk_carioca). Ще він робить хаус і [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).'
+- q: 'Який трек SETTWOR найпопулярніший?'
+  a: '[GOT ME UP 2](/uk/releases/#release-get-it-vol-1) з альбому GET IT, Vol.1. 22 лютого 2026 року він подолав 1 000 000 прослуховувань на всіх платформах. Більше прослуховувань немає в жодного іншого релізу артиста.'
+- q: 'Коли SETTWOR випустив перший трек?'
+  a: 'У 2021 році, трек «[Light Wave](/uk/releases/#release-light-wave)». Псевдонім SETTWOR і канал на YouTube з’явилися у 2020 році. Про п’ятиріччя цього релізу є [окрема новина](/uk/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/).'
+- q: 'Коли вийшов перший фонк-трек SETTWOR?'
+  a: '8 травня 2022 року, трек «[LUNATIC](/uk/releases/#release-lunatic)».'
+- q: 'Який перший альбом SETTWOR?'
+  a: '[GET IT, Vol.1](/uk/releases/#release-get-it-vol-1) (2024), перший повноформатний альбом. 28 березня 2025 року вийшов мікстейп [BREAKPOINT Mixtape](/uk/releases/#release-breakpoint-mixtape).'
+- q: 'Які альбоми є в SETTWOR?'
+  a: '[GET IT, Vol.1](/uk/releases/#release-get-it-vol-1) (2024), [BREAKPOINT Mixtape](/uk/releases/#release-breakpoint-mixtape) (2025) і [GOT ME UP (Deluxe)](/uk/releases/#release-got-me-up-deluxe) (2026). Усі релізи зібрані на [сторінці релізів](/uk/releases/).'
+- q: 'Що таке BREAKPOINT Mixtape?'
+  a: 'Мікстейп SETTWOR, вийшов 28 березня 2025 року. З нього почалася зміна звучання: SETTWOR частково відійшов від фонку в бік [бразильського фанку](https://en.wikipedia.org/wiki/Funk_carioca), хаусу та EDM. [Слухати і трекліст](/uk/releases/#release-breakpoint-mixtape).'
+- q: 'Що таке GOT ME UP (Deluxe)?'
+  a: 'Альбом, що вийшов 15 березня 2026 року до другої річниці GET IT, Vol.1. У ньому 12 треків: оригінальний GOT ME UP, GOT ME UP 2, їхні версії Alternate Mix, а також Slowed і Sped Up версії. [Слухати і трекліст](/uk/releases/#release-got-me-up-deluxe).'
+- q: 'Що за трек OG KILLIN’?'
+  a: '«[OG KILLIN’](/uk/releases/#release-og-killin)» вийшов 26 вересня 2025 року. Це агресивний і швидкий басовий трек у дусі олдскульного фонку. У перші дні він набрав рекордну для SETTWOR кількість прослуховувань, і з нього почалася серія релізів кожної другої п’ятниці.'
+- q: 'Чи робить SETTWOR бразильський фанк?'
+  a: 'Так. Перший трек у цьому жанрі, «[NOITE SELVAGEM](/uk/releases/#release-noite-selvagem)», вийшов 12 грудня 2025 року ([новина](/uk/news/2025/12/first-track-in-the-brazilian-funk-genre/)). Артист називає це експериментом і не планує повністю переходити на бразильський фанк.'
+- q: 'З ким співпрацював SETTWOR?'
+  a: 'З Mc Baiano: перевипуск «[SE TU QUER](/uk/releases/#release-se-tu-quer)» (4 вересня 2026, [новина](/uk/news/2026/09/SETTWOR-Re-releases-SE-TU-QUER-with-Mc-Baiano/)). З [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2): трек «[Toma Jatada](/uk/releases/#release-toma-jatada)» (10 жовтня 2026, [новина](/uk/news/2026/10/SETTWOR-and-MC-GW-Release-Toma-Jatada/)), обидва релізи вийшли за підтримки Authentic Records. На Nutaria Records MC GW є на фіті в перевипуску «[VINTE E QUATRO](/uk/releases/#release-vinte-e-quatro)» (листопад 2026) і в новому треку «XERECÃO XEREQUINHA» (11 грудня 2026).'
+- q: 'Хто такий MC GW?'
+  a: 'Відомий бразильський виконавець фанку. З ним SETTWOR випустив «[Toma Jatada](/uk/releases/#release-toma-jatada)», перевипуск «[VINTE E QUATRO](/uk/releases/#release-vinte-e-quatro)» і «XERECÃO XEREQUINHA». [Сторінка MC GW на Spotify](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2).'
+- q: 'Чи є в SETTWOR власний лейбл?'
+  a: 'Так, Nutaria Records. SETTWOR почав його створювати 1 листопада 2026 року ([новина](/uk/news/2026/11/SETTWOR-starts-planning-Nutaria-Records/)). У листопаді він перевипустив на ньому частину своїх старих релізів, а 11 грудня 2026 року там вийшов перший новий трек, «XERECÃO XEREQUINHA» з MC GW.'
+- q: 'Який перший новий трек на Nutaria Records?'
+  a: '«XERECÃO XEREQUINHA» з MC GW, вийшов 11 грудня 2026 року. До нього лейбл випускав лише перевипуски старих релізів SETTWOR, наприклад «[Light Wave](/uk/releases/#release-light-wave)» і «[VINTE E QUATRO](/uk/releases/#release-vinte-e-quatro)».'
+- q: 'На яких лейблах виходить музика SETTWOR?'
+  a: '«[SE TU QUER](/uk/releases/#release-se-tu-quer)» і «[Toma Jatada](/uk/releases/#release-toma-jatada)» вийшли за підтримки Authentic Records. З листопада 2026 року його релізи виходять на власному лейблі Nutaria Records.'
+- q: 'Що таке Nutaria?'
+  a: 'Соціальна платформа для артистів, яку SETTWOR створює з 1 листопада 2026 року. У ній є профілі артистів, оцінки треків, пошук співавторів, статистика й надсилання демо на Nutaria Records. Доступ поки закритий: зареєструватися можна лише за одноразовим кодом доступу. Сайт: [nutaria.settwor.com.pl](https://nutaria.settwor.com.pl).'
+- q: 'Як надіслати демо на Nutaria Records?'
+  a: 'Через [Nutaria](https://nutaria.settwor.com.pl): демо публікується як пост і з того ж посту надсилається на лейбл. Відповідь приходить у розділі з демо (My demos) і на пошту. Приймаються лише власні роботи, без каверів і без чужого вокалу без дозволу.'
+- q: 'Що таке Nutaria Sign?'
+  a: 'Безкоштовний сервіс Nutaria для split sheet — документів про те, кому яка частка в пісні належить. Усі співавтори підписують документ онлайн, а [перевірити підписаний PDF](https://nutaria.settwor.com.pl/sign/verify) може будь-хто, без акаунта. Сервіс з’явився 27 листопада 2026 року. Сайт: [nutaria.settwor.com.pl/sign](https://nutaria.settwor.com.pl/sign).'
+- q: 'Що таке Ledgertone?'
+  a: 'Незалежний рейтинг артистів фонку та бразильського фонку, який SETTWOR запустив 28 жовтня 2026 року ([новина](/uk/news/2026/10/SETTWOR-launches-Ledgertone/)). Місце залежить від кількості слухачів на Pandora за останні 28 днів. Ledgertone не пов’язаний із Pandora. Сайт: [ledgertone.settwor.com.pl](https://ledgertone.settwor.com.pl).'
+- q: 'Яке місце в SETTWOR у рейтингу фонку?'
+  a: 'У [рейтингу Ledgertone](/uk/top-phonk-artist/) від 27 жовтня 2026 року SETTWOR посідає 13 місце в Phonk і 22 місце в Brazilian Phonk. У квітні 2025 року він був на 6 місці серед виконавців фонку на Pandora.'
+- q: 'Що таке CDRA?'
+  a: '[CDRA](https://cdra.settwor.com.pl) (Certified Digital Release Award) — власна премія SETTWOR за кількість прослуховувань на всіх платформах разом. Це не офіційна сертифікація музичної індустрії. Проєкт з’явився у 2025 році й був перезапущений 27 жовтня 2026 року ([новина](/uk/news/2026/10/SETTWOR-relaunches-CDRA/)).'
+- q: 'Які нагороди CDRA отримав SETTWOR?'
+  a: '[GOT ME UP 2](/uk/releases/#release-get-it-vol-1) отримав бронзу (1 травня 2025), срібло (22 липня 2025) і золото (22 лютого 2026). Альбом [GET IT, Vol.1](/uk/releases/#release-get-it-vol-1) отримав бронзу взимку 2026 року, а сам SETTWOR як артист отримав бронзу в жовтні 2026 року. Усі нагороди є на сайті [CDRA](https://cdra.settwor.com.pl).'
+- q: 'Скільки прослуховувань у SETTWOR?'
+  a: 'Загальна кількість прослуховувань перевищила 1 мільйон 21 жовтня 2025 року і 2 мільйони 17 травня 2026 року (з першого релізу у 2021 році).'
+- q: 'Чи є в SETTWOR канал на YouTube?'
+  a: 'Так: [youtube.com/c/settwor](https://youtube.com/c/settwor). Канал створено у 2020 році, з 2 листопада 2022 року він має статус офіційного каналу музиканта, на ньому понад 600 відео, а 9 липня 2024 року перегляди перевищили 10 мільйонів.'
+- q: 'Які відео виходять на YouTube-каналі SETTWOR?'
+  a: 'На [каналі](https://youtube.com/c/settwor) понад 600 відео. Здебільшого це обробки різних треків у версіях 8D audio, slowed і sped up, ще є кілька мешапів і власні треки SETTWOR.'
+- q: 'Який трек SETTWOR найшвидше набрав прослуховування?'
+  a: '«[XEREQUINHA NERVOSA](/uk/releases/#release-xerequinha-nervosa)»: 10 000 прослуховувань на Spotify за 11 днів. До нього рекорд був у «[SE TU QUER](/uk/releases/#release-se-tu-quer)»: 10 000 за 36 днів.'
+- q: 'Чи видаляли канал SETTWOR на YouTube?'
+  a: 'Так. 13 червня 2023 року YouTube видалив канал, але того ж дня після апеляції його відновили. 11 жовтня 2025 року канал зламали й продали, а 14 жовтня SETTWOR повернув його за допомогою YouTube.'
+- q: 'Чи випускає SETTWOR музику регулярно?'
+  a: 'У вересні 2025 року з треком «[OG KILLIN’](/uk/releases/#release-og-killin)» він запустив серію релізів: новий трек кожної другої п’ятниці. Після «[XEREQUINHA NERVOSA](/uk/releases/#release-xerequinha-nervosa)» серію поставлено на паузу.'
+- q: 'Де слухати SETTWOR?'
+  a: 'У [Spotify](https://open.spotify.com/artist/5BD8hsAGp1fwJKcnlQWjGf), Apple Music, [YouTube](https://youtube.com/c/settwor) та на інших платформах. Посилання на кожен реліз є на [сторінці релізів](/uk/releases/).'
+- q: 'Які офіційні соцмережі в SETTWOR?'
+  a: '[Spotify](https://open.spotify.com/artist/5BD8hsAGp1fwJKcnlQWjGf), [YouTube](https://youtube.com/c/settwor), [Instagram](https://instagram.com/settwor) і [Telegram](https://settw0r.t.me).'
+- q: 'Який офіційний сайт у SETTWOR?'
+  a: '[settwor.com.pl](/uk/). З 30 жовтня 2026 року сайт і всі проєкти SETTWOR розміщені на цьому домені ([новина](/uk/news/2026/10/SETTWOR-Moves-to-settwor.com.pl/)). Новини артиста виходять у розділі [Новини](/uk/news/).'
+- q: 'Де знайти тексти пісень SETTWOR?'
+  a: 'На сайті є [текст GOT ME UP 2](/lyrics/got-me-up-2/).'
+- q: 'Чи можна використовувати фотографії SETTWOR?'
+  a: 'Так. [Фотографії на цьому сайті](/uk/photo/) можна вільно використовувати із зазначенням автора за ліцензією [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/). Як правильно вказати автора, пояснює [сторінка ліцензії фото](/uk/license/).'
+- q: 'Яка пошта для зв’язку з SETTWOR?'
+  a: '[settwor@gmail.com](mailto:settwor@gmail.com)'
+- q: 'Який зріст у SETTWOR?'
+  a: '173 см'
 refs_title: "Примітки"
 sources:
 - title: "SETTWOR — сторінка виконавця"
@@ -186,7 +234,7 @@ external:
 ---
 ## Коротка інформація
 
-SETTWOR працює музичним продюсером і робить [фонк](https://en.wikipedia.org/wiki/Phonk), [бразильський фанк](https://en.wikipedia.org/wiki/Funk_carioca) та [танцювальну електронну музику](https://en.wikipedia.org/wiki/Electronic_dance_music). Родом він із [Кривого Рогу](https://en.wikipedia.org/wiki/Kryvyi_Rih), [Україна](https://en.wikipedia.org/wiki/Ukraine), а в 2022 році переїхав до [Польщі](https://en.wikipedia.org/wiki/Poland). Окрім музики, керує відомим 8D-каналом.[\[1\]](#ref-1)[\[14\]](#ref-14)[\[15\]](#ref-15)
+SETTWOR — артист і продюсер. Він робить [фонк](https://en.wikipedia.org/wiki/Phonk), [бразильський фанк](https://en.wikipedia.org/wiki/Funk_carioca) та [танцювальну електронну музику](https://en.wikipedia.org/wiki/Electronic_dance_music). Родом він із [Кривого Рогу](https://en.wikipedia.org/wiki/Kryvyi_Rih), [Україна](https://en.wikipedia.org/wiki/Ukraine), а в 2022 році переїхав до [Польщі](https://en.wikipedia.org/wiki/Poland). Окрім музики, керує відомим 8D-каналом, робить рейтинг [Ledgertone](https://ledgertone.settwor.com.pl) і платформу для артистів [Nutaria](https://nutaria.settwor.com.pl).[\[1\]](#ref-1)[\[14\]](#ref-14)[\[15\]](#ref-15)
 
 На платформі [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio) SETTWOR входить до числа виконавців фонку, яких активно слухають. Його треки стабільно набирають прослуховування й продовжують залучати нових слухачів.[\[2\]](#ref-2) SETTWOR — активний і стрімко зростаючий артист. У квітні 2025 року він посідав 6 місце серед виконавців фонку на Pandora, а в [рейтингу Ledgertone](/top-phonk-artist) від 27 жовтня 2026 року посідає 13 місце в Phonk і 22 місце в Brazilian Phonk.
 
@@ -208,7 +256,7 @@ SETTWOR народився 8 лютого 2007 року в [Кривому Ро�
 
 ### Перші релізи
 
-У 2018 році SETTWOR почав із нуля вчитися музичному виробництву. Спочатку були прості біти, і звучали вони далеко не ідеально: хіти з першого разу не виходять. Навички росли, і незабаром він зрозумів, що хоче бути не просто бітмейкером, а повноцінним музикантом і продюсером.[\[19\]](#ref-19)
+У 2018 році SETTWOR почав із нуля вчитися музичному виробництву. Спочатку були прості біти, і звучали вони далеко не ідеально: хіти з першого разу не виходять. Навички росли, і незабаром він зрозумів, що хоче стати повноцінним музикантом і продюсером.[\[19\]](#ref-19)
 
 У 2020 році він узяв псевдонім SETTWOR і створив однойменний канал на [YouTube](https://youtube.com/c/settwor), щоб публікувати свої роботи та майбутню музику.[\[3\]](#ref-3)
 
@@ -222,13 +270,13 @@ SETTWOR народився 8 лютого 2007 року в [Кривому Ро�
 
 9 лютого 2023 року вийшов трек [GOT ME UP](/releases#release-got-me-up). Пізніше, з альбомом [GET IT, Vol.1](/releases#release-get-it-vol-1), коли в SETTWOR було більше досвіду й технічних навичок, він випустив перероблену версію, [GOT ME UP 2](/releases#release-get-it-vol-1). Найбільше прослуховувань у його каталозі набрав саме GOT ME UP 2, він сильно виділяється серед решти робіт.[\[6\]](#ref-6)[\[20\]](#ref-20)
 
-15 грудня 2023 року вийшов [DON'T STOP](/releases#release-don-t-stop). Звучанням він помітно відрізнявся від попередніх фонк-релізів і відкривав новий напрям. Для творчості SETTWOR це був перший помітний поворот. Фонком він і далі займався, але стиль і підхід до продакшну змінилися, а основну увагу він почав приділяти альбомам, а не окремим синглам. Відтоді він експериментує з різними стилями, і це досі лишається важливою частиною його роботи.[\[20\]](#ref-20)
+15 грудня 2023 року вийшов [DON'T STOP](/releases#release-don-t-stop). Звучанням він помітно відрізнявся від попередніх фонк-релізів і відкривав новий напрям. Для творчості SETTWOR це був перший помітний поворот. Фонком він і далі займався, але стиль і підхід до продакшну змінилися, а основну увагу він почав приділяти альбомам, а не окремим синглам. Відтоді він експериментує з різними стилями.[\[20\]](#ref-20)
 
 ### Музика і життя
 
 Музика посіла майже все життя SETTWOR і залишала мало місця для чогось іншого. Він виходив на вулицю майже щодня й годинами слухав свої роботи, думаючи, як зробити їх кращими. Навіть коли не було часу подумати, музика залишалася поруч: ідеї, плани, способи покращити треки, способи зробити так, щоб їх почули.
 
-SETTWOR одночасно любив і ненавидів те, що музика стала такою невіддільною частиною його життя. Роки роздумів, експериментів і самонавчання дали результат. На них спирається все, що він робить зараз.
+SETTWOR одночасно любив і ненавидів те, що музика стала такою невіддільною частиною його життя. Роки самонавчання дали результат. На них спирається все, що він робить зараз.
 
 ### 2025 рік
 
@@ -252,9 +300,15 @@ SETTWOR одночасно любив і ненавидів те, що музи�
 
 У березні зростання стало рівнішим. У квітні загальна кількість прослуховувань перевищила 200 000 за місяць, майже вдвічі більше, ніж місяцем раніше. Вище за один місяць у SETTWOR ще не було.
 
-4 вересня 2026 року вийшов перевипуск [SE TU QUER](/releases#release-se-tu-quer), тепер уже спільний із Mc Baiano. Його вокал SETTWOR використав ще в оригінальній версії треку. Реліз вийшов на Authentic Records. За п’ять років музичної кар’єри це перша спільна робота SETTWOR з іншим артистом.[\[8\]](#ref-8)[\[17\]](#ref-17)
+4 вересня 2026 року вийшов перевипуск [SE TU QUER](/releases#release-se-tu-quer), тепер уже спільний із Mc Baiano. Його вокал SETTWOR використав ще в оригінальній версії треку. Реліз вийшов на Authentic Records ([новина](/uk/news/2026/09/SETTWOR-Re-releases-SE-TU-QUER-with-Mc-Baiano/)). За п’ять років музичної кар’єри це перша спільна робота SETTWOR з іншим артистом.[\[8\]](#ref-8)[\[17\]](#ref-17)
 
-10 жовтня 2026 року вийшов [Toma Jatada](/releases#release-toma-jatada), спільний трек SETTWOR і [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2), відомого артиста та головного голосу бразильського фанку. Реліз вийшов за підтримки Authentic Records.[\[9\]](#ref-9)[\[13\]](#ref-13)[\[18\]](#ref-18)
+10 жовтня 2026 року вийшов [Toma Jatada](/releases#release-toma-jatada), спільний трек SETTWOR і [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2), відомого артиста та головного голосу бразильського фанку. Реліз вийшов за підтримки Authentic Records ([новина](/uk/news/2026/10/SETTWOR-and-MC-GW-Release-Toma-Jatada/)).[\[9\]](#ref-9)[\[13\]](#ref-13)[\[18\]](#ref-18)
+
+28 жовтня 2026 року SETTWOR запустив [Ledgertone](https://ledgertone.settwor.com.pl), незалежний рейтинг артистів фонку та бразильського фонку на [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio). Місце в ньому залежить від кількості слухачів за останні 28 днів ([новина](/uk/news/2026/10/SETTWOR-launches-Ledgertone/), [рейтинг SETTWOR](/uk/top-phonk-artist/)). SETTWOR сам веде проєкт і сам у ньому бере участь, за тим самим правилом, що й усі інші.
+
+1 листопада 2026 року він почав створювати [Nutaria](https://nutaria.settwor.com.pl), соціальну платформу для артистів, і її лейбл [Nutaria Records](/uk/news/2026/11/SETTWOR-starts-planning-Nutaria-Records/). Назва походить від польського слова *nuta*, «нота». 27 листопада на платформі з’явився [Nutaria Sign](https://nutaria.settwor.com.pl/sign): у ньому співавтори треку онлайн підписують split sheet, документ про те, кому яка частка в пісні належить.
+
+У листопаді 2026 року SETTWOR перевипустив частину своїх старих релізів, зокрема дебютний [Light Wave](/releases#release-light-wave), на власному лейблі Nutaria Records. [VINTE E QUATRO](/releases#release-vinte-e-quatro) під час перевипуску вийшов уже з MC GW на фіті. 11 грудня 2026 року на лейблі вийшов перший новий трек SETTWOR, XERECÃO XEREQUINHA, і на ньому теж є фіт з MC GW.
 
 ### Серія релізів
 

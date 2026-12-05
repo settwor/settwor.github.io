@@ -37,46 +37,94 @@ highlights:
 - year: '2026'
   text: GOT ME UP 2 supera 1.000.000 de reproducciones (22 de febrero) y el total de reproducciones llega a 2 millones (17 de mayo).
 - year: '2026'
-  text: 'Primeras colaboraciones: Mc Baiano en SE TU QUER (4 de septiembre) y MC GW en Toma Jatada (10 de octubre).'
+  text: 'Primeras colaboraciones: Mc Baiano en SE TU QUER (4 de septiembre) y MC GW en Toma Jatada (10 de octubre). Después MC GW aparece en el relanzamiento de VINTE E QUATRO (noviembre) y en XERECÃO XEREQUINHA (11 de diciembre).'
+- year: '2026'
+  text: 'Lanza Ledgertone (28 de octubre). Empieza a crear Nutaria y el sello Nutaria Records (1 de noviembre) y lanza Nutaria Sign (27 de noviembre).'
 faq:
-- q: ¿Quién es SETTWOR?
-  a: SETTWOR es un productor musical de Kryvyi Rih (Ucrania) que vive en Polonia. Hace phonk, funk brasileño y música electrónica/de baile, y publica música desde 2021.
-- q: ¿Cuándo nació SETTWOR?
-  a: SETTWOR nació el 8 de febrero de 2007.
-- q: ¿De dónde es SETTWOR?
-  a: SETTWOR es de Kryvyi Rih, Ucrania.
-- q: ¿Dónde vive SETTWOR?
-  a: SETTWOR vive en Polonia, adonde se mudó en 2022.
-- q: ¿En qué géneros trabaja SETTWOR?
-  a: Principalmente phonk y funk brasileño, también EDM.
-- q: ¿Cuál es el tema más popular de SETTWOR?
-  a: GOT ME UP 2, del álbum GET IT, Vol.1. El 22 de febrero de 2026 superó 1.000.000 de reproducciones en todas las plataformas y es el lanzamiento más exitoso de su carrera.
-- q: ¿Cuándo publicó SETTWOR su primer tema?
-  a: En 2021, con «Light Wave». El nombre SETTWOR y su canal de YouTube datan de 2020.
-- q: ¿Cuándo publicó su primer tema de phonk?
-  a: El 8 de mayo de 2022, con «LUNATIC».
-- q: ¿Cuál fue el primer álbum de SETTWOR?
-  a: GET IT, Vol.1 (2024) fue su primer álbum completo. El mixtape BREAKPOINT Mixtape llegó el 28 de marzo de 2025.
-- q: ¿SETTWOR hace funk brasileño?
-  a: Sí. Su primer tema del género, «NOITE SELVAGEM», salió el 12 de diciembre de 2025. Lo considera un experimento y no planea pasarse por completo al funk brasileño.
-- q: ¿Con quién ha colaborado SETTWOR?
-  a: Con Mc Baiano en el relanzamiento de «SE TU QUER» (4 de septiembre de 2026) y con MC GW en «Toma Jatada» (10 de octubre de 2026). Ambos lanzamientos contaron con el apoyo de Authentic Records.
-- q: ¿Cuántas reproducciones tiene SETTWOR?
-  a: Sus reproducciones totales superaron el millón el 21 de octubre de 2025 y los 2 millones el 17 de mayo de 2026, contando desde su primer lanzamiento en 2021.
-- q: ¿Tiene SETTWOR un canal de YouTube?
-  a: 'Sí: youtube.com/c/settwor. Lo abrió en 2020; desde el 2 de noviembre de 2022 es un canal oficial de músico, tiene más de 600 videos y el 9 de julio de 2024 superó los 10 millones de visualizaciones.'
-- q: ¿SETTWOR publica música con regularidad?
-  a: En septiembre de 2025 inició una serie de lanzamientos con un tema nuevo cada dos viernes. Tras «XEREQUINHA NERVOSA» la serie quedó en pausa.
-- q: ¿Dónde puedo escuchar a SETTWOR?
-  a: En Spotify, Apple Music, YouTube y otras plataformas. Los enlaces de cada lanzamiento están en la página Releases de este sitio.
-- q: ¿Cuáles son las redes oficiales de SETTWOR?
-  a: Spotify, YouTube (youtube.com/c/settwor), Instagram (instagram.com/settwor) y Telegram (settw0r.t.me). Todos los enlaces están reunidos en este sitio.
-- q: ¿Puedo usar las fotos de SETTWOR?
-  a: Sí. Las fotografías de este sitio se pueden usar libremente dando crédito, bajo la licencia Creative Commons BY 4.0. La página de licencia de las fotos explica cómo dar el crédito.
-- q: ¿Cuál es el correo electrónico de SETTWOR?
-  a: settwor@gmail.com
-- q: ¿Cuánto mide SETTWOR?
-  a: 173 cm
+- q: '¿Quién es SETTWOR?'
+  a: 'SETTWOR es un artista y productor de [Kryvyi Rih](https://en.wikipedia.org/wiki/Kryvyi_Rih) (Ucrania) que vive en Polonia. Hace [phonk](https://en.wikipedia.org/wiki/Phonk), [funk brasileño](https://en.wikipedia.org/wiki/Funk_carioca) y música electrónica de baile, y publica música desde 2021.'
+- q: '¿Cuándo nació SETTWOR?'
+  a: 'SETTWOR nació el 8 de febrero de 2007.'
+- q: '¿De dónde es SETTWOR?'
+  a: 'SETTWOR es de [Kryvyi Rih](https://en.wikipedia.org/wiki/Kryvyi_Rih), Ucrania.'
+- q: '¿Dónde vive SETTWOR?'
+  a: 'SETTWOR vive en Polonia, adonde se mudó en 2022.'
+- q: '¿A qué se dedicaba SETTWOR antes de la música?'
+  a: 'A la programación. De niño estudió lenguajes de programación durante mucho tiempo; después probó varios pasatiempos y acabó haciendo música.'
+- q: '¿Cuándo empezó SETTWOR a hacer música?'
+  a: 'En 2018. Empezó con beats sencillos, y su primer lanzamiento, «[Light Wave](/es/releases/#release-light-wave)», salió en 2021.'
+- q: '¿Estudió música SETTWOR?'
+  a: 'No, aprendió por su cuenta, experimentando con sus temas durante horas. Más tarde dijo que le habría gustado estudiar música de forma profesional.'
+- q: '¿Qué géneros hace SETTWOR?'
+  a: 'Sobre todo [phonk](https://en.wikipedia.org/wiki/Phonk) y [funk brasileño](https://en.wikipedia.org/wiki/Funk_carioca), y también house y [EDM](https://en.wikipedia.org/wiki/Electronic_dance_music).'
+- q: '¿Cuál es el tema más popular de SETTWOR?'
+  a: '[GOT ME UP 2](/es/releases/#release-get-it-vol-1), del álbum GET IT, Vol.1. El 22 de febrero de 2026 superó 1.000.000 de reproducciones en todas las plataformas. Ningún otro lanzamiento del artista tiene más reproducciones.'
+- q: '¿Cuándo publicó SETTWOR su primer tema?'
+  a: 'En 2021, con «[Light Wave](/es/releases/#release-light-wave)». Adoptó el nombre SETTWOR y abrió su canal de YouTube en 2020. El quinto aniversario de este lanzamiento tiene [su propia noticia](/es/news/2026/10/SETTWOR-Celebrates-Five-Years-of-Music/).'
+- q: '¿Cuándo salió el primer tema de phonk de SETTWOR?'
+  a: 'El 8 de mayo de 2022, con «[LUNATIC](/es/releases/#release-lunatic)».'
+- q: '¿Cuál fue el primer álbum de SETTWOR?'
+  a: '[GET IT, Vol.1](/es/releases/#release-get-it-vol-1) (2024), su primer álbum completo. El 28 de marzo de 2025 salió el mixtape [BREAKPOINT Mixtape](/es/releases/#release-breakpoint-mixtape).'
+- q: '¿Qué álbumes ha publicado SETTWOR?'
+  a: '[GET IT, Vol.1](/es/releases/#release-get-it-vol-1) (2024), [BREAKPOINT Mixtape](/es/releases/#release-breakpoint-mixtape) (2025) y [GOT ME UP (Deluxe)](/es/releases/#release-got-me-up-deluxe) (2026). Todos los lanzamientos están en la [página de lanzamientos](/es/releases/).'
+- q: '¿Qué es BREAKPOINT Mixtape?'
+  a: 'Un mixtape de SETTWOR publicado el 28 de marzo de 2025. Con él empezó un cambio de sonido: SETTWOR se alejó en parte del phonk hacia el [funk brasileño](https://en.wikipedia.org/wiki/Funk_carioca), el house y el EDM. [Escuchar y lista de temas](/es/releases/#release-breakpoint-mixtape).'
+- q: '¿Qué es GOT ME UP (Deluxe)?'
+  a: 'Un álbum publicado el 15 de marzo de 2026 por el segundo aniversario de GET IT, Vol.1. Tiene 12 temas: el GOT ME UP original, GOT ME UP 2, sus versiones Alternate Mix y versiones Slowed y Sped Up. [Escuchar y lista de temas](/es/releases/#release-got-me-up-deluxe).'
+- q: '¿Qué es el tema OG KILLIN’?'
+  a: '«[OG KILLIN’](/es/releases/#release-og-killin)» salió el 26 de septiembre de 2025. Es un tema de bajos agresivo y rápido al estilo del phonk de la vieja escuela. En sus primeros días logró cifras récord de reproducciones para SETTWOR y con él empezó la serie de un tema nuevo cada dos viernes.'
+- q: '¿Hace SETTWOR funk brasileño?'
+  a: 'Sí. Su primer tema de funk brasileño, «[NOITE SELVAGEM](/es/releases/#release-noite-selvagem)», salió el 12 de diciembre de 2025 ([noticia](/es/news/2025/12/first-track-in-the-brazilian-funk-genre/)). Lo ve como un experimento y no planea pasarse del todo a este género.'
+- q: '¿Con quién ha colaborado SETTWOR?'
+  a: 'Con Mc Baiano en el relanzamiento de «[SE TU QUER](/es/releases/#release-se-tu-quer)» (4 de septiembre de 2026, [noticia](/es/news/2026/09/SETTWOR-Re-releases-SE-TU-QUER-with-Mc-Baiano/)) y con [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2) en «[Toma Jatada](/es/releases/#release-toma-jatada)» (10 de octubre de 2026, [noticia](/es/news/2026/10/SETTWOR-and-MC-GW-Release-Toma-Jatada/)). Ambos lanzamientos contaron con el respaldo de Authentic Records. En Nutaria Records, MC GW colabora en el relanzamiento de «[VINTE E QUATRO](/es/releases/#release-vinte-e-quatro)» (noviembre de 2026) y en el tema nuevo «XERECÃO XEREQUINHA» (11 de diciembre de 2026).'
+- q: '¿Quién es MC GW?'
+  a: 'Un conocido artista brasileño de funk. Con él SETTWOR publicó «[Toma Jatada](/es/releases/#release-toma-jatada)», el relanzamiento de «[VINTE E QUATRO](/es/releases/#release-vinte-e-quatro)» y «XERECÃO XEREQUINHA». [MC GW en Spotify](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2).'
+- q: '¿Tiene SETTWOR su propio sello?'
+  a: 'Sí, Nutaria Records. SETTWOR empezó a crearlo el 1 de noviembre de 2026 ([noticia](/es/news/2026/11/SETTWOR-starts-planning-Nutaria-Records/)). En noviembre relanzó en él parte de sus lanzamientos antiguos, y el 11 de diciembre de 2026 salió su primer tema nuevo, «XERECÃO XEREQUINHA» con MC GW.'
+- q: '¿Cuál es el primer tema nuevo de Nutaria Records?'
+  a: '«XERECÃO XEREQUINHA» con MC GW, publicado el 11 de diciembre de 2026. Antes, el sello solo había publicado relanzamientos de temas antiguos de SETTWOR, como «[Light Wave](/es/releases/#release-light-wave)» y «[VINTE E QUATRO](/es/releases/#release-vinte-e-quatro)».'
+- q: '¿En qué sellos sale la música de SETTWOR?'
+  a: '«[SE TU QUER](/es/releases/#release-se-tu-quer)» y «[Toma Jatada](/es/releases/#release-toma-jatada)» salieron con el respaldo de Authentic Records. Desde noviembre de 2026 sus lanzamientos salen en su propio sello, Nutaria Records.'
+- q: '¿Qué es Nutaria?'
+  a: 'Una plataforma social para artistas que SETTWOR desarrolla desde el 1 de noviembre de 2026. Tiene perfiles de artistas, valoraciones de temas, búsqueda de colaboradores, estadísticas y envío de demos a Nutaria Records. El acceso aún está cerrado: solo se puede entrar con un código de acceso de un solo uso. Web: [nutaria.settwor.com.pl](https://nutaria.settwor.com.pl).'
+- q: '¿Cómo enviar una demo a Nutaria Records?'
+  a: 'A través de [Nutaria](https://nutaria.settwor.com.pl): la demo se sube como publicación y desde esa misma publicación se envía al sello. La respuesta llega en la sección de demos (My demos) y por correo. Solo se aceptan obras propias, sin versiones ni voces ajenas sin permiso.'
+- q: '¿Qué es Nutaria Sign?'
+  a: 'Una herramienta gratuita de Nutaria para split sheets, los documentos que indican a quién pertenece cada parte de una canción. Todos los coautores firman en línea, y cualquiera puede [comprobar un PDF firmado](https://nutaria.settwor.com.pl/sign/verify) sin cuenta. Se lanzó el 27 de noviembre de 2026. Web: [nutaria.settwor.com.pl/sign](https://nutaria.settwor.com.pl/sign).'
+- q: '¿Qué es Ledgertone?'
+  a: 'Un ranking independiente de artistas de Phonk y Brazilian Phonk que SETTWOR lanzó el 28 de octubre de 2026 ([noticia](/es/news/2026/10/SETTWOR-launches-Ledgertone/)). El puesto depende de los oyentes en Pandora durante los últimos 28 días. Ledgertone no está afiliado a Pandora. Web: [ledgertone.settwor.com.pl](https://ledgertone.settwor.com.pl).'
+- q: '¿Qué puesto ocupa SETTWOR en el ranking de phonk?'
+  a: 'En el [ranking de Ledgertone](/es/top-phonk-artist/) del 27 de octubre de 2026, SETTWOR ocupa el puesto 13 en Phonk y el puesto 22 en Brazilian Phonk. En abril de 2025 ocupó el puesto 6 entre los artistas de phonk en Pandora.'
+- q: '¿Qué es CDRA?'
+  a: '[CDRA](https://cdra.settwor.com.pl) (Certified Digital Release Award) es el premio propio de SETTWOR por reproducciones en todas las plataformas juntas. No es una certificación oficial de la industria musical. El proyecto nació en 2025 y se relanzó el 27 de octubre de 2026 ([noticia](/es/news/2026/10/SETTWOR-relaunches-CDRA/)).'
+- q: '¿Qué premios CDRA ha recibido SETTWOR?'
+  a: '[GOT ME UP 2](/es/releases/#release-get-it-vol-1) recibió Bronce (1 de mayo de 2025), Plata (22 de julio de 2025) y Oro (22 de febrero de 2026). El álbum [GET IT, Vol.1](/es/releases/#release-get-it-vol-1) recibió Bronce en el invierno de 2026, y SETTWOR como artista recibió Bronce en octubre de 2026. Todos los premios están en la web de [CDRA](https://cdra.settwor.com.pl).'
+- q: '¿Cuántas reproducciones tiene SETTWOR?'
+  a: 'Sus reproducciones totales superaron 1 millón el 21 de octubre de 2025 y 2 millones el 17 de mayo de 2026, contando desde su primer lanzamiento en 2021.'
+- q: '¿Tiene SETTWOR canal de YouTube?'
+  a: 'Sí: [youtube.com/c/settwor](https://youtube.com/c/settwor). Lo abrió en 2020. Desde el 2 de noviembre de 2022 es un canal oficial de músico, tiene más de 600 vídeos y superó los 10 millones de visualizaciones el 9 de julio de 2024.'
+- q: '¿Qué vídeos hay en el canal de YouTube de SETTWOR?'
+  a: 'El [canal](https://youtube.com/c/settwor) tiene más de 600 vídeos. La mayoría son versiones de distintos temas en 8D audio, slowed y sped up, además de algunos mashups y temas propios de SETTWOR.'
+- q: '¿Qué tema de SETTWOR sumó reproducciones más rápido?'
+  a: '«[XEREQUINHA NERVOSA](/es/releases/#release-xerequinha-nervosa)»: 10 000 reproducciones en Spotify en 11 días. Antes, el récord era de «[SE TU QUER](/es/releases/#release-se-tu-quer)»: 10 000 en 36 días.'
+- q: '¿Eliminaron alguna vez el canal de YouTube de SETTWOR?'
+  a: 'Sí. El 13 de junio de 2023 YouTube eliminó el canal, pero lo restauró ese mismo día tras una apelación. El 11 de octubre de 2025 el canal fue hackeado y vendido, y el 14 de octubre SETTWOR lo recuperó con ayuda de YouTube.'
+- q: '¿Publica SETTWOR música con regularidad?'
+  a: 'En septiembre de 2025, con «[OG KILLIN’](/es/releases/#release-og-killin)», empezó una serie de lanzamientos con un tema nuevo cada dos viernes. La serie está en pausa desde «[XEREQUINHA NERVOSA](/es/releases/#release-xerequinha-nervosa)».'
+- q: '¿Dónde escuchar a SETTWOR?'
+  a: 'En [Spotify](https://open.spotify.com/artist/5BD8hsAGp1fwJKcnlQWjGf), Apple Music, [YouTube](https://youtube.com/c/settwor) y otras plataformas. Los enlaces de cada lanzamiento están en la [página de lanzamientos](/es/releases/).'
+- q: '¿Cuáles son las redes sociales oficiales de SETTWOR?'
+  a: '[Spotify](https://open.spotify.com/artist/5BD8hsAGp1fwJKcnlQWjGf), [YouTube](https://youtube.com/c/settwor), [Instagram](https://instagram.com/settwor) y [Telegram](https://settw0r.t.me).'
+- q: '¿Cuál es la web oficial de SETTWOR?'
+  a: '[settwor.com.pl](/es/). Desde el 30 de octubre de 2026, la web y todos los proyectos de SETTWOR están en este dominio ([noticia](/es/news/2026/10/SETTWOR-Moves-to-settwor.com.pl/)). Las noticias del artista están en la sección [Noticias](/es/news/).'
+- q: '¿Dónde encontrar las letras de SETTWOR?'
+  a: 'La web tiene la [letra de GOT ME UP 2](/lyrics/got-me-up-2/).'
+- q: '¿Puedo usar las fotos de SETTWOR?'
+  a: 'Sí. Las [fotografías de esta web](/es/photo/) se pueden usar libremente citando al autor, con la licencia [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/). La [página de licencia de las fotos](/es/license/) explica cómo citar al autor.'
+- q: '¿Cuál es el correo de SETTWOR?'
+  a: '[settwor@gmail.com](mailto:settwor@gmail.com)'
+- q: '¿Cuánto mide SETTWOR?'
+  a: '173 cm'
 refs_title: "Referencias"
 sources:
 - title: "SETTWOR — página del artista"
@@ -186,7 +234,7 @@ external:
 ---
 ## Información breve
 
-SETTWOR es un productor musical que trabaja con [phonk](https://en.wikipedia.org/wiki/Phonk), [funk brasileño](https://en.wikipedia.org/wiki/Funk_carioca) y [música electrónica de baile](https://en.wikipedia.org/wiki/Electronic_dance_music). Es originario de [Kryvyi Rih](https://en.wikipedia.org/wiki/Kryvyi_Rih), [Ucrania](https://en.wikipedia.org/wiki/Ukraine), y en 2022 se mudó a [Polonia](https://en.wikipedia.org/wiki/Poland). Se le conoce sobre todo por su música, su canal de [YouTube](https://youtube.com/c/settwor) y los cortos vídeos de [TikTok](https://en.wikipedia.org/wiki/TikTok) con sus temas.[\[1\]](#ref-1)[\[14\]](#ref-14)[\[15\]](#ref-15)
+SETTWOR es un artista y productor que trabaja con [phonk](https://en.wikipedia.org/wiki/Phonk), [funk brasileño](https://en.wikipedia.org/wiki/Funk_carioca) y [música electrónica de baile](https://en.wikipedia.org/wiki/Electronic_dance_music). Es originario de [Kryvyi Rih](https://en.wikipedia.org/wiki/Kryvyi_Rih), [Ucrania](https://en.wikipedia.org/wiki/Ukraine), y en 2022 se mudó a [Polonia](https://en.wikipedia.org/wiki/Poland). Se le conoce sobre todo por su música, su canal de [YouTube](https://youtube.com/c/settwor) y los cortos vídeos de [TikTok](https://en.wikipedia.org/wiki/TikTok) con sus temas. Además dirige el ranking [Ledgertone](https://ledgertone.settwor.com.pl) y desarrolla [Nutaria](https://nutaria.settwor.com.pl), una plataforma para artistas.[\[1\]](#ref-1)[\[14\]](#ref-14)[\[15\]](#ref-15)
 
 En [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio), SETTWOR es uno de los artistas de phonk que más se escuchan. Sus temas suman reproducciones de forma constante y siguen llegando a nuevos oyentes.[\[2\]](#ref-2) SETTWOR es un artista activo y de rápido crecimiento. En abril de 2025 ocupó el puesto 6 entre los artistas de phonk en Pandora, y en el [ranking de Ledgertone](/top-phonk-artist) del 27 de octubre de 2026 ocupa el puesto 13 en Phonk y el puesto 22 en Brazilian Phonk.
 
@@ -208,7 +256,7 @@ Después probó distintos pasatiempos hasta que encontró la música. La aprendi
 
 ### Primeros lanzamientos
 
-En 2018, SETTWOR empezó a aprender producción musical desde cero. Todo comenzó con beats sencillos que estaban lejos de ser perfectos: los éxitos rara vez llegan al primer intento. Sus habilidades mejoraron y pronto se dio cuenta de que quería ser un músico y productor completo, no solo un creador de beats.[\[19\]](#ref-19)
+En 2018, SETTWOR empezó a aprender producción musical desde cero. Todo comenzó con beats sencillos que estaban lejos de ser perfectos: los éxitos rara vez llegan al primer intento. Sus habilidades mejoraron y pronto se dio cuenta de que quería llegar a ser un músico y productor completo.[\[19\]](#ref-19)
 
 En 2020 adoptó el nombre artístico SETTWOR y creó un canal de [YouTube](https://youtube.com/c/settwor) con el mismo nombre para compartir su trabajo y su futura música.[\[3\]](#ref-3)
 
@@ -222,13 +270,13 @@ De 2021 a 2025, SETTWOR fue ganando experiencia y publicando cada vez más temas
 
 El 9 de febrero de 2023 publicó el tema [GOT ME UP](/releases#release-got-me-up). Más tarde, con el álbum [GET IT, Vol.1](/releases#release-get-it-vol-1), cuando ya tenía más experiencia y dominio técnico, presentó una versión reelaborada, [GOT ME UP 2](/releases#release-get-it-vol-1). Con el tiempo GOT ME UP 2 se convirtió en su lanzamiento más exitoso, muy por delante de sus otras obras en reproducciones.[\[6\]](#ref-6)[\[20\]](#ref-20)
 
-El 15 de diciembre de 2023 salió [DON'T STOP](/releases#release-don-t-stop). Sonaba claramente distinto de sus lanzamientos anteriores de phonk y apuntaba a una nueva dirección. Fue el primer giro claro en su trabajo. Siguió con el phonk, pero cambiaron el estilo y el enfoque de producción, y puso el foco en los álbumes en lugar de en sencillos sueltos. Desde entonces experimenta con distintos estilos, y lo sigue haciendo.[\[20\]](#ref-20)
+El 15 de diciembre de 2023 salió [DON'T STOP](/releases#release-don-t-stop). Sonaba claramente distinto de sus lanzamientos anteriores de phonk y apuntaba a una nueva dirección. Fue el primer giro claro en su trabajo. Siguió con el phonk, pero cambiaron el estilo y el enfoque de producción, y puso el foco en los álbumes en lugar de en sencillos sueltos. Desde entonces experimenta con distintos estilos.[\[20\]](#ref-20)
 
 ### Música y vida
 
 La música ocupó casi toda la vida de SETTWOR y dejó poco espacio para otra cosa. Salía a la calle casi todos los días y escuchaba sus temas durante horas, pensando cómo mejorarlos. Incluso cuando no tenía tiempo libre para reflexionar, la música estaba con él: ideas, planes, maneras de mejorar sus canciones, maneras de asegurarse de que la gente las escuchara.
 
-A SETTWOR le gustaba y a la vez le molestaba lo mucho que la música se había metido en su vida. Los años de reflexión, experimentación y aprendizaje por su cuenta dieron resultado. Todo lo que hace hoy se apoya en ellos.
+A SETTWOR le gustaba y a la vez le molestaba lo mucho que la música se había metido en su vida. Los años de aprendizaje por su cuenta dieron resultado. Todo lo que hace hoy se apoya en ellos.
 
 ### 2025
 
@@ -252,9 +300,15 @@ En febrero el crecimiento se aceleró: las reproducciones totales más que se du
 
 En marzo el crecimiento fue más estable. En abril las reproducciones mensuales totales superaron las 200 000, casi el doble que el mes anterior. Nunca había tenido un mes mejor.
 
-El 4 de septiembre de 2026 se relanzó [SE TU QUER](https://open.spotify.com/album/4G27W8LQxr3H8mROcotpUQ?si=oyYOnmnaRu6c9dVP1Q6XqA) como colaboración con Mc Baiano, cuyas voces SETTWOR ya había usado en la versión original. El lanzamiento salió a través de Authentic Records. En cinco años de carrera musical, es su primera colaboración con otro artista.[\[8\]](#ref-8)[\[17\]](#ref-17)
+El 4 de septiembre de 2026 se relanzó [SE TU QUER](https://open.spotify.com/album/4G27W8LQxr3H8mROcotpUQ?si=oyYOnmnaRu6c9dVP1Q6XqA) como colaboración con Mc Baiano, cuyas voces SETTWOR ya había usado en la versión original. El lanzamiento salió a través de Authentic Records ([noticia](/es/news/2026/09/SETTWOR-Re-releases-SE-TU-QUER-with-Mc-Baiano/)). En cinco años de carrera musical, es su primera colaboración con otro artista.[\[8\]](#ref-8)[\[17\]](#ref-17)
 
-El 10 de octubre de 2026 salió [Toma Jatada](https://open.spotify.com/album/00W2qdOjV3whkK3L6W2VxL?si=AMXQNtG0TZa1gZQpQDFLnA), una colaboración entre SETTWOR y [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2?si=hnimUqf2S4yWmN5XUBcApw), un artista muy conocido y la voz principal del funk brasileño. El lanzamiento contó con el respaldo de Authentic Records.[\[9\]](#ref-9)[\[13\]](#ref-13)[\[18\]](#ref-18)
+El 10 de octubre de 2026 salió [Toma Jatada](https://open.spotify.com/album/00W2qdOjV3whkK3L6W2VxL?si=AMXQNtG0TZa1gZQpQDFLnA), una colaboración entre SETTWOR y [MC GW](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2?si=hnimUqf2S4yWmN5XUBcApw), un artista muy conocido y la voz principal del funk brasileño. El lanzamiento contó con el respaldo de Authentic Records ([noticia](/es/news/2026/10/SETTWOR-and-MC-GW-Release-Toma-Jatada/)).[\[9\]](#ref-9)[\[13\]](#ref-13)[\[18\]](#ref-18)
+
+El 28 de octubre de 2026, SETTWOR lanzó [Ledgertone](https://ledgertone.settwor.com.pl), un ranking independiente de artistas de Phonk y Brazilian Phonk en [Pandora](https://en.wikipedia.org/wiki/Pandora_Radio). El puesto depende del número de oyentes en los últimos 28 días ([noticia](/es/news/2026/10/SETTWOR-launches-Ledgertone/), [SETTWOR en el ranking](/es/top-phonk-artist/)). SETTWOR dirige el proyecto y también aparece en él, con la misma regla que todos los demás.
+
+El 1 de noviembre de 2026 empezó a crear [Nutaria](https://nutaria.settwor.com.pl), una plataforma social para artistas, y su sello, [Nutaria Records](/es/news/2026/11/SETTWOR-starts-planning-Nutaria-Records/). El nombre viene de la palabra polaca *nuta*, «nota». El 27 de noviembre la plataforma estrenó [Nutaria Sign](https://nutaria.settwor.com.pl/sign), donde los coautores de un tema firman en línea un split sheet, el documento que indica a quién pertenece cada parte de una canción.
+
+En noviembre de 2026, SETTWOR relanzó parte de sus lanzamientos antiguos, entre ellos su debut [Light Wave](/releases#release-light-wave), en su propio sello, Nutaria Records. [VINTE E QUATRO](/releases#release-vinte-e-quatro) volvió con MC GW como artista invitado. El 11 de diciembre de 2026, el sello publicó el primer tema nuevo de SETTWOR, XERECÃO XEREQUINHA, también con MC GW.
 
 ### Serie de lanzamientos
 
