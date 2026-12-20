@@ -19,7 +19,7 @@ sources:
 ---
 On November 27, 2026, [Nutaria](/news/2026/11/SETTWOR-builds-Nutaria/), the artist platform SETTWOR is building, got [Nutaria Sign](https://nutaria.settwor.com.pl/sign).[\[3\]](#ref-3) It is made for split sheets, the documents where people who made a song together write down who did what and who owns which share.
 
-The tool is free, but only Nutaria members can use it. Checking a signed document needs no account.[\[1\]](#ref-1)
+The tool is free, but only Nutaria members can use it. Checking a signed document needs no account. Common questions about the platform are answered in the [Nutaria Q&A](https://nutaria.settwor.com.pl/faq), and the platform itself is described on the [About Nutaria](https://nutaria.settwor.com.pl/about) page.[\[1\]](#ref-1)
 
 ## Two templates
 

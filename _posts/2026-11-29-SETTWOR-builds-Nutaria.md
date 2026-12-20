@@ -20,7 +20,7 @@ sources:
   url: "https://nutaria.settwor.com.pl/roadmap"
   site: "nutaria.settwor.com.pl"
 ---
-SETTWOR is building [Nutaria](https://nutaria.settwor.com.pl), a social platform for artists. Work on it began on November 1, 2026.[\[1\]](#ref-1)[\[2\]](#ref-2) The project is based in Poland and is still in private development. The name comes from the Polish word *nuta*, which means "note".
+SETTWOR is building [Nutaria](https://nutaria.settwor.com.pl), a social platform for artists. Work on it began on November 1, 2026.[\[1\]](#ref-1)[\[2\]](#ref-2) The project is based in Poland and is still in private development. The name comes from the Polish word *nuta*, which means "note". More about the platform is on the [About Nutaria](https://nutaria.settwor.com.pl/about) page, with common questions answered in the [Nutaria Q&A](https://nutaria.settwor.com.pl/faq).
 
 The [first article about the project](/news/2026/11/SETTWOR-starts-planning-Nutaria-Records/) on this site was only about the label. Now Nutaria Records is one part of Nutaria: it is the platform's label, and it still works with phonk and Brazilian Phonk.[\[2\]](#ref-2)
 
