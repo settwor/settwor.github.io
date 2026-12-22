@@ -1,5 +1,8 @@
 name: Remove fuse hidden once
-on: workflow_dispatch
+on:
+  push:
+    branches: [chore/remove-fuse-hidden-2026-12-22]
+    paths: ['.github/workflows/remove-fuse-hidden-once.yml']
 permissions:
   contents: write
 jobs:
