@@ -14,7 +14,7 @@ jobs:
           ref: chore/remove-fuse-hidden-2026-12-22
       - name: Delete fuse hidden files and this workflow
         run: |
-          find . -path ./.git -prune -o -type f -name '.fuse_hidden*' -print -delete
+          find . -type f -name '.fuse_hidden*' -not -path './.git/*' -print -delete
           rm .github/workflows/remove-fuse-hidden-once.yml
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
